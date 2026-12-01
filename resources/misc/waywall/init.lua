@@ -73,9 +73,19 @@ ModeManager:define("tall", {
 })
 
 local wide_sens = 1
+local height = 384 * 1.25
+local width = 1920
+scene:register("wide_full_view", {
+	kind = "mirror",
+	options = {
+		src = { x = 0, y = 0, w = width, h = 384 },
+		dst = { x = 0, y = 1080 / 2 - (height / 2), w = 1920, h = height },
+	},
+	groups = { "wide" },
+})
 
 ModeManager:define("wide", {
-	width = 16384,
+	width = width,
 	height = 384,
 	toggle_guard = function()
 		return not waywall.get_key("F3")

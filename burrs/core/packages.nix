@@ -111,7 +111,7 @@
       drumgizmo
       reaper-sws-extension
       reaper-reapack-extension
-      r2modman
+      gale
       sqlite
       librsvg
       yamlfmt

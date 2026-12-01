@@ -1,5 +1,5 @@
 // Maniaplanet engine classes documentation for 2026-02-02 16:51:19
-// Generated with Openplanet 1.29.5 (next, Public, 1234ad9e)
+// Generated with Openplanet 1.29.14 (next, Public, 6fd4200f)
 // https://openplanet.dev/
 
 using namespace MwFoundations;

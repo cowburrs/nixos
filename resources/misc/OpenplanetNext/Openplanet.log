@@ -1,273 +1,630 @@
-[        Platform] [  LOG] [14:21:29.047]  Openplanet for Trackmania Next x64
-[        Platform] [ TRAC] [14:21:29.047]  (c) Melissa Geels 2016 - 2026
-[        Platform] [ TRAC] [14:21:29.047]  https://openplanet.dev/
-[        Platform] [  LOG] [14:21:29.047]  Openplanet starting on 2026-07-21
-[        Platform] [  LOG] [14:21:29.050]  Engine: 2026-02-02 16:51:19
-[        Platform] [  LOG] [14:21:29.050]  Openplanet: 1.29.5 (next, Public, 1234ad9e)
-[        Platform] [ TRAC] [14:21:29.050]  Identifier: 0x000000006980D607
-[        Platform] [ TRAC] [14:21:29.050]  Process ID: 1236
-[        Platform] [  LOG] [14:21:29.053]  Setting up hook callbacks...
-[        Platform] [  LOG] [14:21:30.077]  Semi entry initialization...
-[        Platform] [  LOG] [14:21:30.077]  Loading settings
-[        Platform] [  LOG] [14:21:30.078]  Update branch: default
-[        Platform] [  LOG] [14:21:30.089]  Requesting app config with timeout 5000...
-[        Platform] [  LOG] [14:21:32.417]  Finding game window..
-[        Platform] [ TRAC] [14:21:32.417]  Window handle: 00020130 ("Trackmania")
-[        Platform] [  LOG] [14:21:32.420]  Initializing meta...
-[        Platform] [  LOG] [14:21:32.433]  Did not find update to install.
-[     WebServices] [  LOG] [14:21:44.027]  NadeoServices account ID: a694d39f-86c2-4429-87bb-f8d505efa3b6
-[        Platform] [  LOG] [14:21:46.106]  Loop entry initialization...
-[        Platform] [  LOG] [14:21:46.106]  Hooking WndProc...
-[        Platform] [  LOG] [14:21:46.106]  Initializing core commands...
-[        Platform] [  LOG] [14:21:46.106]  Initializing sockets...
-[        Platform] [  LOG] [14:21:46.106]  Adding user library path...
-[        Platform] [  LOG] [14:21:46.106]  Initializing audio...
-[           Audio] [  LOG] [14:21:46.107]  Setting playback device to "Speakers (PulseAudio Output)"
-[        Platform] [  LOG] [14:21:46.119]  Initializing scripting...
-[    ScriptEngine] [  LOG] [14:21:46.352]  Registered 2659 classes
-[        Platform] [ TRAC] [14:21:47.080]  Writing type definitions to file: "C:/users/steamuser/OpenplanetNext/Openplanet.h"
-[        Platform] [  LOG] [14:21:47.122]  Writing json to file: "C:/users/steamuser/OpenplanetNext/OpenplanetNext.json"
-[        Platform] [  LOG] [14:21:47.146]  Dumping Openplanet documentation to C:/users/steamuser/OpenplanetNext/OpenplanetCore.json
-[        Platform] [  LOG] [14:21:47.155]  Initializing overlay...
-[         Overlay] [  LOG] [14:21:47.166]  Loading user style: S:/common/Trackmania/Openplanet/DefaultStyle.toml
-[        Platform] [  LOG] [14:21:47.174]  Beginning script engine...
-[    ScriptEngine] [  LOG] [14:21:47.178]  Adding plugins...
-[    ScriptEngine] [ TRAC] [14:21:47.205]  Loaded plugin 'NadeoServices' (version 1.0)
-[    ScriptEngine] [ TRAC] [14:21:47.234]  MLHook.op/:/Logging.as (29, 1) : INFO : Compiling void RenderLogsWindow()
-[    ScriptEngine] [ WARN] [14:21:47.234]  MLHook.op/:/Logging.as (38, 40) : WARN : Signed/Unsigned mismatch
-[    ScriptEngine] [ TRAC] [14:21:47.241]  Loaded zipped plugin 'MLHook' (version 0.5.4)
-[    ScriptEngine] [ TRAC] [14:21:47.285]  MLFeedRaceData.op/:/MLFeed_ExportShared.as (279, 9) : INFO : Compiling int PlayerCpInfo::get_RoyalTA_SegmentFinishedAt(int) const
-[    ScriptEngine] [ WARN] [14:21:47.285]  MLFeedRaceData.op/:/MLFeed_ExportShared.as (280, 44) : WARN : Signed/Unsigned mismatch
-[    ScriptEngine] [ TRAC] [14:21:47.289]  MLFeedRaceData.op/:/Main.as (363, 9) : INFO : Compiling int _PlayerCpInfo::get_RoyalTA_SegmentFinishedAt(int) const
-[    ScriptEngine] [ WARN] [14:21:47.289]  MLFeedRaceData.op/:/Main.as (364, 44) : WARN : Signed/Unsigned mismatch
-[    ScriptEngine] [ TRAC] [14:21:47.307]  Loaded zipped plugin 'MLFeedRaceData' (version 0.6.4)
-[    ScriptEngine] [ TRAC] [14:21:47.345]  Loaded zipped plugin 'UltimateMedalsExtended' (version 1.9)
-[    ScriptEngine] [ TRAC] [14:21:47.350]  Loaded plugin 'Camera' (version 1.0)
-[    ScriptEngine] [ TRAC] [14:21:47.356]  Loaded plugin 'EditorDeveloper' (version 1.0)
-[    ScriptEngine] [ TRAC] [14:21:47.380]  Loaded plugin 'VehicleState' (version 1.0)
-[    ScriptEngine] [ TRAC] [14:21:47.412]  Loaded zipped plugin 'Dashboard' (version 1.9.8)
-[    ScriptEngine] [ TRAC] [14:21:47.420]  Loaded plugin 'Finetuner' (version 1.0)
-[    ScriptEngine] [ TRAC] [14:21:47.441]  Loaded zipped plugin 'SplitSpeeds' (version 2.2.3)
-[    ScriptEngine] [ TRAC] [14:21:47.447]  Loaded plugin 'InfiniteEmbedSize' (version 1.0)
-[    ScriptEngine] [ TRAC] [14:21:47.460]  Loaded zipped plugin 'ak-hints' (version 0.1.9)
-[    ScriptEngine] [ TRAC] [14:21:47.467]  anyghost.op/:/render.as (26, 1) : INFO : Compiling void RenderInterface()
-[    ScriptEngine] [ WARN] [14:21:47.467]  anyghost.op/:/render.as (123, 51) : WARN : The operand is implicitly converted to handle in order to compare them
-[    ScriptEngine] [ TRAC] [14:21:47.471]  Loaded zipped plugin 'anyghost' (version 1.4)
-[    ScriptEngine] [ TRAC] [14:21:47.477]  Loaded plugin 'UsefulInformation' (version 1.0)
-[    ScriptEngine] [ TRAC] [14:21:47.482]  Loaded plugin 'Stats' (version 1.0)
-[    ScriptEngine] [ TRAC] [14:21:47.486]  Loaded plugin 'ClassicMenu' (version 1.1)
-[    ScriptEngine] [ WARN] [14:21:47.487]  Couldn't find optional plugin dependency "ticker" while loading plugin "ChampionMedals"
-[    ScriptEngine] [ TRAC] [14:21:47.522]  Loaded zipped plugin 'ChampionMedals' (version 1.22)
-[   ScriptRuntime] [ TRAC] [14:21:47.693] [ghosts-pp]  Found: 89 91 04 0D 00 00 8B 05 ?? ?? ?? ?? 48 89 7C 24 28 4C 89 7C 24 20 85 C0 74 2D 8B FD 8B F0 at 0x00000001406A216A
-[   ScriptRuntime] [ TRAC] [14:21:47.710] [ghosts-pp]  Found: 03 00 00 F3 0F 11 91 ?? 03 00 00 76 at 0x0000000141076A8D
-[   ScriptRuntime] [ TRAC] [14:21:47.725] [ghosts-pp]  Found: CD CC 4C 3E F3 0F 11 89 ?? 03 00 00 C3 at 0x0000000141075C3D
-[    ScriptEngine] [ TRAC] [14:21:47.726]  Loaded zipped plugin 'ghosts-pp' (version 0.4.8)
-[    ScriptEngine] [ TRAC] [14:21:47.736]  Loaded zipped plugin 'UnintrusiveCheckpointTimer' (version 0.2.7)
-[    ScriptEngine] [ TRAC] [14:21:47.837]  Loaded zipped plugin 'WarriorMedals' (version 1.12.2)
-[    ScriptEngine] [ TRAC] [14:21:47.848]  Loaded plugin 'Controls' (version 1.0)
-[    ScriptEngine] [ TRAC] [14:21:47.899]  Loaded plugin 'PluginManager' (version 1.0)
-[    ScriptEngine] [ TRAC] [14:21:47.909]  Loaded zipped plugin 'Gear-Change-Indicator' (version 1.3)
-[    ScriptEngine] [ WARN] [14:21:47.910]  Couldn't find optional plugin dependency "DuckMedals" while loading plugin "GrindingStats"
-[    ScriptEngine] [ TRAC] [14:21:47.957]  Loaded zipped plugin 'GrindingStats' (version 2.1.12)
-[    ScriptEngine] [ TRAC] [14:21:47.972]  Loaded plugin 'Discord' (version 1.0)
-[    ScriptEngine] [ TRAC] [14:21:48.068]  Loaded zipped plugin 'DiscordRivalryPing' (version 1.2.2)
-[    ScriptEngine] [ TRAC] [14:21:48.115]  Loaded zipped plugin 'Copium' (version 1.4.1)
-[    ScriptEngine] [ TRAC] [14:21:48.129]  Loaded plugin 'BigDecor' (version 1.0)
-[    ScriptEngine] [  LOG] [14:21:48.130]  Adding legacy plugins...
-[    ScriptEngine] [ TRAC] [14:21:48.134]  Loaded legacy plugin 'Plugin_MapAudioFix' (version 1.0)
-[    ScriptEngine] [  LOG] [14:21:48.134]  Plugins added!
-[        Platform] [  LOG] [14:21:48.137]  Initialized!
-[   ScriptRuntime] [ERROR] [14:21:48.138] [MLFeedRaceData]  DEPRECATED: awaitable.WithRunContext() is no longer valid. Use Meta::StartWithRunContext instead.
-[   ScriptRuntime] [ERROR] [14:21:48.138] [MLFeedRaceData]  DEPRECATED: awaitable.WithRunContext() is no longer valid. Use Meta::StartWithRunContext instead.
-[   ScriptRuntime] [  LOG] [14:21:48.164] [InfiniteEmbedSize]  Patched! Backup: "76"
-[   ScriptRuntime] [ TRAC] [14:21:48.206] [ghosts-pp]  ghosts++ checking permissions
-[   ScriptRuntime] [ TRAC] [14:21:48.207] [ghosts-pp]  checked permissions
-[   ScriptRuntime] [ TRAC] [14:21:48.207] [ghosts-pp]  Version Compat URL: https://openplanet.dev/plugin/ghosts-pp/config/version-compat
-[   ScriptRuntime] [ TRAC] [14:21:48.207] [WarriorMedals]  reading C:/users/steamuser/OpenplanetNext/PluginStorage/WarriorMedals/hidden.json
-[   ScriptRuntime] [ WARN] [14:21:48.207] [WarriorMedals]  Unable to open json file 'C:/users/steamuser/OpenplanetNext/PluginStorage/WarriorMedals/hidden.json': No such file or directory
-[   ScriptRuntime] [ TRAC] [14:21:48.207] [WarriorMedals]  reading C:/users/steamuser/OpenplanetNext/PluginStorage/WarriorMedals/read.json
-[   ScriptRuntime] [ TRAC] [14:21:48.219] [PluginManager]  Checking for plugin updates..
-[   ScriptRuntime] [  LOG] [14:21:48.219] [Discord]  Initializing Discord...
-[   ScriptRuntime] [ TRAC] [14:21:48.220] [DiscordRivalryPing]  Tried to get Discord User - was not ready!
-[   ScriptRuntime] [ TRAC] [14:21:48.220] [Copium]  registering UME medals
-[   ScriptRuntime] [ TRAC] [14:21:48.222] [MLFeedRaceData]  registered MLHook event for type: MLHook_Event_ListUids_Pair
-[   ScriptRuntime] [ TRAC] [14:21:48.222] [MLFeedRaceData]  registered MLHook event for type: MLHook_Event_ListUids_Clear
-[   ScriptRuntime] [ TRAC] [14:21:48.222] [MLFeedRaceData]  registered MLHook event for type: MLHook_Event_ListUids_IsReqActive
-[   ScriptRuntime] [ TRAC] [14:21:48.223] [MLFeedRaceData]  registered MLHook event for type: MLHook_Event_ListUids_SliceInfo
-[   ScriptRuntime] [ TRAC] [14:21:48.223] [MLFeedRaceData]  registered MLHook event for type: MLHook_Event_ListUids_OrigMapIx
-[   ScriptRuntime] [ TRAC] [14:21:48.223] [MLFeedRaceData]  registered MLHook event for type: MLHook_Event_ListUids_UidsResp
-[   ScriptRuntime] [ERROR] [14:21:48.228] [UnintrusiveCheckpointTimer]  DEPRECATED: Do not use the Draw namespace anymore! GetWidth and GetHeight have moved to the Display namespace.
-[   ScriptRuntime] [ERROR] [14:21:48.228] [UnintrusiveCheckpointTimer]      #0  void Internal::ReportDrawSizeDeprecation() (S:/common/Trackmania/Openplanet/Scripts/Compatibility.as line 63)
-[   ScriptRuntime] [ERROR] [14:21:48.228] [UnintrusiveCheckpointTimer]      #1  int Draw::GetHeight() (S:/common/Trackmania/Openplanet/Scripts/Compatibility.as line 149)
-[   ScriptRuntime] [ERROR] [14:21:48.228] [UnintrusiveCheckpointTimer]      #2  vec2 GetScreen() (UnintrusiveCheckpointTimer.op/:/CustomPos.as line 82)
-[   ScriptRuntime] [ERROR] [14:21:48.228] [UnintrusiveCheckpointTimer]      #3  void RenderEarly() (UnintrusiveCheckpointTimer.op/:/CustomPos.as line 69)
-[   ScriptRuntime] [ TRAC] [14:21:48.229] [NadeoServices]  Waiting for existing token request to finish
-[   ScriptRuntime] [ TRAC] [14:21:48.229] [MLFeedRaceData]  registered MLHook event for type: MLHook_Event_RaceStats_PlayerCP
-[   ScriptRuntime] [ TRAC] [14:21:48.229] [MLFeedRaceData]  registered MLHook event for type: MLHook_Event_RaceStats_PlayerLeft
-[   ScriptRuntime] [ TRAC] [14:21:48.229] [MLFeedRaceData]  registered MLHook event for type: MLHook_Event_RaceStats_PlayerRaceTimes
-[   ScriptRuntime] [ TRAC] [14:21:48.229] [MLFeedRaceData]  registered MLHook event for type: MLHook_Event_RaceStats_PlayerInfo
-[   ScriptRuntime] [ TRAC] [14:21:48.229] [MLFeedRaceData]  registered MLHook event for type: MLHook_Event_RaceStats_MatchKeyPair
-[   ScriptRuntime] [ TRAC] [14:21:48.229] [MLFeedRaceData]  registered MLHook event for type: MLHook_Event_RaceStats_COTDQualiInfo
-[   ScriptRuntime] [ TRAC] [14:21:48.229] [MLFeedRaceData]  registered MLHook event for type: MLHook_Event_RaceStats_LapsNb
-[   ScriptRuntime] [ TRAC] [14:21:48.229] [MLFeedRaceData]  registered MLHook event for type: MLHook_Event_RaceStats_Warmup
-[   ScriptRuntime] [ TRAC] [14:21:48.229] [MLFeedRaceData]  registered MLHook event for type: MLHook_Event_RaceStats_PlayerRaceProgression
-[   ScriptRuntime] [ TRAC] [14:21:48.229] [MLFeedRaceData]  registered MLHook event for type: MLHook_Event_MLFeedKOs_PlayerStatus
-[   ScriptRuntime] [ TRAC] [14:21:48.229] [MLFeedRaceData]  registered MLHook event for type: MLHook_Event_MLFeedKOs_MatchKeyPair
-[   ScriptRuntime] [ TRAC] [14:21:48.229] [MLFeedRaceData]  registered MLHook event for type: MLHook_Event_TeamsFeed_MatchKeyPair
-[   ScriptRuntime] [ TRAC] [14:21:48.229] [MLFeedRaceData]  registered MLHook event for type: TMGame_Record_NewRecord
-[   ScriptRuntime] [ TRAC] [14:21:48.229] [MLFeedRaceData]  registered MLHook event for type: MLHook_Event_GhostData
-[   ScriptRuntime] [ TRAC] [14:21:48.229] [MLFeedRaceData]  registered MLHook event for type: MLHook_Event_GhostData_Removed
-[   ScriptRuntime] [ TRAC] [14:21:48.229] [WarriorMedals]  getting token 1...
-[   ScriptRuntime] [ TRAC] [14:21:48.721] [DiscordRivalryPing]  Tried to get Discord User - was not ready!
-[   ScriptRuntime] [ TRAC] [14:21:49.221] [DiscordRivalryPing]  Tried to get Discord User - was not ready!
-[   ScriptRuntime] [ TRAC] [14:21:49.663] [PluginManager]  No plugin updates found!
-[   ScriptRuntime] [ TRAC] [14:21:49.721] [DiscordRivalryPing]  Tried to get Discord User - was not ready!
-[   ScriptRuntime] [ TRAC] [14:21:50.221] [DiscordRivalryPing]  Tried to get Discord User - was not ready!
-[   ScriptRuntime] [ TRAC] [14:21:50.379] [ghosts-pp]  Got GameVersionSafe status: false
-[   ScriptRuntime] [ WARN] [14:21:50.379] [ghosts-pp]  Game version (2026-02-02_17_51) not marked as compatible with this version of the plugin -- will be inactive!
-[   ScriptRuntime] [ WARN] [14:21:50.379] [ghosts-pp]  
-[   ScriptRuntime] [ WARN] [14:21:50.379] [ghosts-pp]  Checking new versions is a manual process and avoids crashing your game after an update.
-[   ScriptRuntime] [ TRAC] [14:21:50.729] [DiscordRivalryPing]  Tried to get Discord User - was not ready!
-[   ScriptRuntime] [ TRAC] [14:21:51.229] [DiscordRivalryPing]  Tried to get Discord User - was not ready!
-[   ScriptRuntime] [ TRAC] [14:21:51.729] [DiscordRivalryPing]  Tried to get Discord User - was not ready!
-[   ScriptRuntime] [ TRAC] [14:21:52.229] [DiscordRivalryPing]  Tried to get Discord User - was not ready!
-[   ScriptRuntime] [ TRAC] [14:21:52.238] [NadeoServices]  Requesting token for audience "NadeoLiveServices"
-[   ScriptRuntime] [ TRAC] [14:21:52.606] [NadeoServices]  Got token for audience "NadeoLiveServices"
-[   ScriptRuntime] [ TRAC] [14:21:54.284] [DiscordRivalryPing]  Tried to get Discord User - was not ready!
-[   ScriptRuntime] [ TRAC] [14:21:58.183] [WarriorMedals]  got token 1, getting token 2...
-[   ScriptRuntime] [ TRAC] [14:22:01.684] [WarriorMedals]  configs: 4
-[   ScriptRuntime] [ TRAC] [14:22:01.684] [WarriorMedals]  got token 2
-[   ScriptRuntime] [ TRAC] [14:22:01.692] [WarriorMedals]  registering UME medal
-[   ScriptRuntime] [ TRAC] [14:22:01.692] [WarriorMedals]  getting all map infos
-[   ScriptRuntime] [ TRAC] [14:22:03.490] [WarriorMedals]  next request: 2026-07-21 17:00:00
-[   ScriptRuntime] [ TRAC] [14:22:03.606] [WarriorMedals]  got all map infos after 1914ms
-[   ScriptRuntime] [ TRAC] [14:22:03.606] [WarriorMedals]  reading PBs from file
-[   ScriptRuntime] [ TRAC] [14:22:03.612] [WarriorMedals]  read all PBs (254) after 6ms
-[   ScriptRuntime] [ TRAC] [14:22:03.612] [WarriorMedals]  getting all PBs...
-[   ScriptRuntime] [ TRAC] [14:22:03.612] [WarriorMedals]  getting PBs with offset 0
-[   ScriptRuntime] [ TRAC] [14:22:06.618] [WarriorMedals]  getting PBs with offset 1000
-[   ScriptRuntime] [ TRAC] [14:22:07.866] [WarriorMedals]  saving PBs to file
-[   ScriptRuntime] [ TRAC] [14:22:07.867] [WarriorMedals]  saved all PBs (272) after 1ms
-[   ScriptRuntime] [ TRAC] [14:22:07.867] [WarriorMedals]  got all PBs (272) after 4255ms
-[   ScriptRuntime] [ TRAC] [14:22:07.867] [WarriorMedals]  building campaigns
-[   ScriptRuntime] [ TRAC] [14:22:07.897] [WarriorMedals]  building campaigns done after 30ms
-[   ScriptRuntime] [ TRAC] [14:22:07.897] [WarriorMedals]  sorting campaigns and maps
-[   ScriptRuntime] [ TRAC] [14:22:07.940] [WarriorMedals]  sorting campaigns and maps done after 42ms
-[   ScriptRuntime] [ TRAC] [14:22:07.940] [WarriorMedals]  setting totals
-[   ScriptRuntime] [ TRAC] [14:22:07.949] [WarriorMedals]  setting totals done after 10ms
-[   ScriptRuntime] [ TRAC] [14:24:00.008] [MLFeedRaceData]  MLFeedKOs: GM change from:  to TM_Campaign_Local
-[   ScriptRuntime] [  LOG] [14:24:04.319] [GrindingStats]  Loading data & starting coroutines for map "emVkJwr9slHvbklWq2tQqEIxcxg"
-[   ScriptRuntime] [  LOG] [14:24:04.320] [GrindingStats]  Read finishes 1 resets 10 time 357530 respawns 41
-[   ScriptRuntime] [  LOG] [14:24:04.320] [GrindingStats]  medals [{"medal":0,"achieved":false,"achieved_time":"          0"},{"medal":1,"achieved":false,"achieved_time":"          0"},{"medal":2,"achieved":false,"achieved_time":"          0"},{"medal":3,"achieved":false,"achieved_time":"          0"},{"medal":4,"achieved":false,"achieved_time":"          0"},{"medal":5,"achieved":false,"achieved_time":"          0"}]
-[   ScriptRuntime] [  LOG] [14:24:04.320] [GrindingStats]  from C:/users/steamuser/OpenplanetNext/PluginStorage/GrindingStats/data/emVkJwr9slHvbklWq2tQqEIxcxg.json
-[   ScriptRuntime] [  LOG] [14:24:04.805] [EditorDeveloper]  Wrote finishes 1 resets 10 time 357530 respawns 41
-[   ScriptRuntime] [  LOG] [14:24:04.805] [EditorDeveloper]  medals [{"medal":0,"achieved":false,"achieved_time":"          0"},{"medal":1,"achieved":false,"achieved_time":"          0"},{"medal":2,"achieved":false,"achieved_time":"          0"},{"medal":3,"achieved":false,"achieved_time":"          0"},{"medal":4,"achieved":false,"achieved_time":"          0"},{"medal":5,"achieved":false,"achieved_time":"          0"}]
-[   ScriptRuntime] [  LOG] [14:24:04.805] [EditorDeveloper]  to C:/users/steamuser/OpenplanetNext/PluginStorage/GrindingStats/data/emVkJwr9slHvbklWq2tQqEIxcxg.json
-[   ScriptRuntime] [ TRAC] [14:24:05.088] [DiscordRivalryPing]  {"score":82031,"clubId":117364,"mapUid":"emVkJwr9slHvbklWq2tQqEIxcxg","position":1,"groupUid":"Personal_Best"}
-[   ScriptRuntime] [ERROR] [14:24:05.988] [Gear-Change-Indicator]  DEPRECATED: Do not use the Draw namespace anymore! GetWidth and GetHeight have moved to the Display namespace.
-[   ScriptRuntime] [ERROR] [14:24:05.988] [Gear-Change-Indicator]      #0  void Internal::ReportDrawSizeDeprecation() (S:/common/Trackmania/Openplanet/Scripts/Compatibility.as line 63)
-[   ScriptRuntime] [ERROR] [14:24:05.988] [Gear-Change-Indicator]      #1  int Draw::GetHeight() (S:/common/Trackmania/Openplanet/Scripts/Compatibility.as line 149)
-[   ScriptRuntime] [ERROR] [14:24:05.988] [Gear-Change-Indicator]      #2  void Render() (Gear-Change-Indicator.op/:/Main.as line 30)
-[   ScriptRuntime] [ TRAC] [14:24:06.198] [MLHook]  MLHook preparing 8 outbound messages to ML
-[   ScriptRuntime] [  LOG] [14:24:11.475] [SplitSpeeds]  V2: Loaded splits from file, online: false, time: 82031, cp count: 9
-[   ScriptRuntime] [  LOG] [14:24:11.475] [SplitSpeeds]  Map switched to emVkJwr9slHvbklWq2tQqEIxcxg, pb = 82031
-[   ScriptRuntime] [ERROR] [14:24:12.972] [ak-hints]  DEPRECATED: Do not use the Draw namespace anymore! GetWidth and GetHeight have moved to the Display namespace.
-[   ScriptRuntime] [ERROR] [14:24:12.972] [ak-hints]      #0  void Internal::ReportDrawSizeDeprecation() (S:/common/Trackmania/Openplanet/Scripts/Compatibility.as line 63)
-[   ScriptRuntime] [ERROR] [14:24:12.972] [ak-hints]      #1  int Draw::GetHeight() (S:/common/Trackmania/Openplanet/Scripts/Compatibility.as line 149)
-[   ScriptRuntime] [ERROR] [14:24:12.972] [ak-hints]      #2  void Render() (ak-hints.op/:/Main.as line 140)
-[   ScriptRuntime] [ TRAC] [14:27:04.384] [Copium]  new best time: 0:54.057
-[   ScriptRuntime] [  LOG] [14:27:13.274] [GrindingStats]  Saving data & stopping coroutines for map "emVkJwr9slHvbklWq2tQqEIxcxg"
-[   ScriptRuntime] [  LOG] [14:27:13.275] [GrindingStats]  Wrote finishes 2 resets 16 time 527262 respawns 63
-[   ScriptRuntime] [  LOG] [14:27:13.275] [GrindingStats]  medals [{"medal":0,"achieved":false,"achieved_time":"          0"},{"medal":1,"achieved":false,"achieved_time":"          0"},{"medal":2,"achieved":false,"achieved_time":"          0"},{"medal":3,"achieved":false,"achieved_time":"          0"},{"medal":4,"achieved":false,"achieved_time":"          0"},{"medal":5,"achieved":false,"achieved_time":"          0"}]
-[   ScriptRuntime] [  LOG] [14:27:13.275] [GrindingStats]  to C:/users/steamuser/OpenplanetNext/PluginStorage/GrindingStats/data/emVkJwr9slHvbklWq2tQqEIxcxg.json
-[   ScriptRuntime] [ TRAC] [14:27:13.291] [MLHook]  MLHook preparing 2 outbound messages to ML
-[   ScriptRuntime] [  LOG] [14:27:15.395] [GrindingStats]  Loading data & starting coroutines for map "OAlkTBkEI_NwygW4aRQjlcDToY9"
-[   ScriptRuntime] [  LOG] [14:27:15.396] [GrindingStats]  Read finishes 1 resets 2 time 63142 respawns 4
-[   ScriptRuntime] [  LOG] [14:27:15.396] [GrindingStats]  medals [{"medal":0,"achieved":true,"achieved_time":"      60603"},{"medal":1,"achieved":false,"achieved_time":"          0"},{"medal":2,"achieved":false,"achieved_time":"          0"},{"medal":3,"achieved":false,"achieved_time":"          0"},{"medal":4,"achieved":false,"achieved_time":"          0"},{"medal":5,"achieved":false,"achieved_time":"          0"}]
-[   ScriptRuntime] [  LOG] [14:27:15.396] [GrindingStats]  from C:/users/steamuser/OpenplanetNext/PluginStorage/GrindingStats/data/OAlkTBkEI_NwygW4aRQjlcDToY9.json
-[   ScriptRuntime] [ TRAC] [14:27:15.404] [MLHook]  MLHook preparing 2 outbound messages to ML
-[   ScriptRuntime] [  LOG] [14:27:16.016] [MLFeedRaceData]  Wrote finishes 1 resets 3 time 63142 respawns 4
-[   ScriptRuntime] [  LOG] [14:27:16.016] [MLFeedRaceData]  medals [{"medal":0,"achieved":true,"achieved_time":"      60603"},{"medal":1,"achieved":false,"achieved_time":"          0"},{"medal":2,"achieved":false,"achieved_time":"          0"},{"medal":3,"achieved":false,"achieved_time":"          0"},{"medal":4,"achieved":false,"achieved_time":"          0"},{"medal":5,"achieved":false,"achieved_time":"          0"}]
-[   ScriptRuntime] [  LOG] [14:27:16.016] [MLFeedRaceData]  to C:/users/steamuser/OpenplanetNext/PluginStorage/GrindingStats/data/OAlkTBkEI_NwygW4aRQjlcDToY9.json
-[   ScriptRuntime] [  LOG] [14:27:17.024] [SplitSpeeds]  V2: Loaded splits from file, online: false, time: 56005, cp count: 16
-[   ScriptRuntime] [  LOG] [14:27:17.024] [SplitSpeeds]  Map switched to OAlkTBkEI_NwygW4aRQjlcDToY9, pb = 56005
-[   ScriptRuntime] [ TRAC] [14:27:23.437] [DiscordRivalryPing]  {"score":56005,"clubId":117364,"mapUid":"OAlkTBkEI_NwygW4aRQjlcDToY9","position":1,"groupUid":"Personal_Best"}
-[   ScriptRuntime] [  LOG] [14:31:23.798] [SplitSpeeds]  ToFile! time: 53322, C:/users/steamuser/OpenplanetNext/PluginStorage/SplitSpeeds/OAlkTBkEI_NwygW4aRQjlcDToY9.json
-[   ScriptRuntime] [ TRAC] [14:31:24.557] [DiscordRivalryPing]  New PB: 56005 -> 53322
-[   ScriptRuntime] [ TRAC] [14:31:24.844] [WarriorMedals]  new pb: 0:53.322
-[   ScriptRuntime] [ TRAC] [14:31:24.844] [WarriorMedals]  setting totals
-[   ScriptRuntime] [ TRAC] [14:31:24.854] [WarriorMedals]  setting totals done after 10ms
-[   ScriptRuntime] [ TRAC] [14:31:25.903] [DiscordRivalryPing]  {"score":53322,"zones":[{"zoneId":"301e1b69-7e13-11e8-8060-e284abfd2bc4","zoneName":"World","ranking":{"position":32902,"length":0}},{"zoneId":"301e237a-7e13-11e8-8060-e284abfd2bc4","zoneName":"Oceania","ranking":{"position":1471,"length":0}},{"zoneId":"301e2dc2-7e13-11e8-8060-e284abfd2bc4","zoneName":"Australia","ranking":{"position":1162,"length":0}},{"zoneId":"301e2e52-7e13-11e8-8060-e284abfd2bc4","zoneName":"Australian Capital Territory","ranking":{"position":40,"length":0}}],"mapUid":"OAlkTBkEI_NwygW4aRQjlcDToY9","groupUid":"Personal_Best"}
-[   ScriptRuntime] [ TRAC] [14:31:27.395] [DiscordRivalryPing]  {"score":56005,"clubId":117364,"mapUid":"OAlkTBkEI_NwygW4aRQjlcDToY9","position":1,"groupUid":"Personal_Best"}
-[   ScriptRuntime] [ TRAC] [14:31:28.625] [DiscordRivalryPing]  {"score":53322,"clubId":117364,"mapUid":"OAlkTBkEI_NwygW4aRQjlcDToY9","position":1,"groupUid":"Personal_Best"}
-[   ScriptRuntime] [ TRAC] [14:31:28.625] [DiscordRivalryPing]  Club Discord Rivalry Position: 1 -> 1
-[   ScriptRuntime] [ TRAC] [14:31:29.868] [DiscordRivalryPing]  official campaign data is null or has ended, fetching new campaign data for 
-[   ScriptRuntime] [ TRAC] [14:31:31.460] [DiscordRivalryPing]  Sent webhook Discord Rivalry to Discord
-[   ScriptRuntime] [  LOG] [14:32:15.629] [GrindingStats]  Wrote finishes 2 resets 15 time 244166 respawns 11
-[   ScriptRuntime] [  LOG] [14:32:15.629] [GrindingStats]  medals [{"medal":0,"achieved":true,"achieved_time":"      60603"},{"medal":1,"achieved":false,"achieved_time":"          0"},{"medal":2,"achieved":false,"achieved_time":"          0"},{"medal":3,"achieved":false,"achieved_time":"          0"},{"medal":4,"achieved":false,"achieved_time":"          0"},{"medal":5,"achieved":false,"achieved_time":"          0"}]
-[   ScriptRuntime] [  LOG] [14:32:15.629] [GrindingStats]  to C:/users/steamuser/OpenplanetNext/PluginStorage/GrindingStats/data/OAlkTBkEI_NwygW4aRQjlcDToY9.json
-[   ScriptRuntime] [ TRAC] [14:34:31.714] [Copium]  new best time: 0:46.066
-[   ScriptRuntime] [  LOG] [14:34:31.774] [SplitSpeeds]  ToFile! time: 51018, C:/users/steamuser/OpenplanetNext/PluginStorage/SplitSpeeds/OAlkTBkEI_NwygW4aRQjlcDToY9.json
-[   ScriptRuntime] [ TRAC] [14:34:32.175] [DiscordRivalryPing]  New PB: 53322 -> 51018
-[   ScriptRuntime] [ TRAC] [14:34:32.341] [WarriorMedals]  new pb: 0:51.018
-[   ScriptRuntime] [ TRAC] [14:34:32.342] [WarriorMedals]  setting totals
-[   ScriptRuntime] [ TRAC] [14:34:32.351] [WarriorMedals]  setting totals done after 10ms
-[   ScriptRuntime] [ TRAC] [14:34:41.981] [DiscordRivalryPing]  {"score":51018,"zones":[{"zoneId":"301e1b69-7e13-11e8-8060-e284abfd2bc4","zoneName":"World","ranking":{"position":31766,"length":0}},{"zoneId":"301e237a-7e13-11e8-8060-e284abfd2bc4","zoneName":"Oceania","ranking":{"position":1422,"length":0}},{"zoneId":"301e2dc2-7e13-11e8-8060-e284abfd2bc4","zoneName":"Australia","ranking":{"position":1129,"length":0}},{"zoneId":"301e2e52-7e13-11e8-8060-e284abfd2bc4","zoneName":"Australian Capital Territory","ranking":{"position":40,"length":0}}],"mapUid":"OAlkTBkEI_NwygW4aRQjlcDToY9","groupUid":"Personal_Best"}
-[   ScriptRuntime] [ TRAC] [14:34:44.373] [DiscordRivalryPing]  {"score":53322,"clubId":117364,"mapUid":"OAlkTBkEI_NwygW4aRQjlcDToY9","position":1,"groupUid":"Personal_Best"}
-[   ScriptRuntime] [ TRAC] [14:34:45.580] [DiscordRivalryPing]  {"score":51018,"clubId":117364,"mapUid":"OAlkTBkEI_NwygW4aRQjlcDToY9","position":1,"groupUid":"Personal_Best"}
-[   ScriptRuntime] [ TRAC] [14:34:45.580] [DiscordRivalryPing]  Club Discord Rivalry Position: 1 -> 1
-[   ScriptRuntime] [ TRAC] [14:34:49.352] [DiscordRivalryPing]  Sent webhook Discord Rivalry to Discord
-[   ScriptRuntime] [  LOG] [14:37:16.119] [GrindingStats]  Wrote finishes 4 resets 25 time 397477 respawns 17
-[   ScriptRuntime] [  LOG] [14:37:16.119] [GrindingStats]  medals [{"medal":0,"achieved":true,"achieved_time":"      60603"},{"medal":1,"achieved":true,"achieved_time":"     327245"},{"medal":2,"achieved":false,"achieved_time":"          0"},{"medal":3,"achieved":false,"achieved_time":"          0"},{"medal":4,"achieved":false,"achieved_time":"          0"},{"medal":5,"achieved":false,"achieved_time":"          0"}]
-[   ScriptRuntime] [  LOG] [14:37:16.119] [GrindingStats]  to C:/users/steamuser/OpenplanetNext/PluginStorage/GrindingStats/data/OAlkTBkEI_NwygW4aRQjlcDToY9.json
-[        Platform] [  LOG] [14:40:17.091]  Game is cleanly shutting down
-[        Platform] [  LOG] [14:40:17.091]  Saving settings
-[           Audio] [  LOG] [14:40:17.091]  Shutting down audio engine
-[    ScriptEngine] [  LOG] [14:40:17.096]  Stopping script engine
-[    ScriptEngine] [ TRAC] [14:40:17.096]  Unloading plugin 'Plugin_MapAudioFix'
-[    ScriptEngine] [ TRAC] [14:40:17.103]  Unloading plugin 'BigDecor'
-[    ScriptEngine] [ TRAC] [14:40:17.116]  Unloading plugin 'Copium'
-[    ScriptEngine] [ TRAC] [14:40:17.130]  Unloading plugin 'DiscordRivalryPing'
-[    ScriptEngine] [ TRAC] [14:40:17.164]  Unloading plugin 'Discord'
-[    ScriptEngine] [ TRAC] [14:40:17.187]  Unloading plugin 'GrindingStats'
-[    ScriptEngine] [ TRAC] [14:40:17.230]  Unloading plugin 'Gear-Change-Indicator'
-[    ScriptEngine] [ TRAC] [14:40:17.239]  Unloading plugin 'PluginManager'
-[    ScriptEngine] [ TRAC] [14:40:17.272]  Unloading plugin 'Controls'
-[    ScriptEngine] [ TRAC] [14:40:17.279]  Unloading plugin 'WarriorMedals'
-[   ScriptRuntime] [ TRAC] [14:40:17.279] [WarriorMedals]  saving PBs to file
-[   ScriptRuntime] [ TRAC] [14:40:17.280] [WarriorMedals]  saved all PBs (272) after 1ms
-[    ScriptEngine] [ TRAC] [14:40:17.316]  Unloading plugin 'UnintrusiveCheckpointTimer'
-[    ScriptEngine] [ TRAC] [14:40:17.316]  Unloading plugin 'ghosts-pp'
-[    ScriptEngine] [ TRAC] [14:40:17.380]  Unloading plugin 'ChampionMedals'
-[    ScriptEngine] [ TRAC] [14:40:17.412]  Unloading plugin 'ClassicMenu'
-[    ScriptEngine] [ TRAC] [14:40:17.412]  Unloading plugin 'Stats'
-[    ScriptEngine] [ TRAC] [14:40:17.415]  Unloading plugin 'UsefulInformation'
-[    ScriptEngine] [ TRAC] [14:40:17.415]  Unloading plugin 'anyghost'
-[    ScriptEngine] [ TRAC] [14:40:17.418]  Unloading plugin 'ak-hints'
-[    ScriptEngine] [ TRAC] [14:40:17.421]  Unloading plugin 'InfiniteEmbedSize'
-[   ScriptRuntime] [  LOG] [14:40:17.421] [InfiniteEmbedSize]  Patch reverted!
-[    ScriptEngine] [ TRAC] [14:40:17.421]  Unloading plugin 'SplitSpeeds'
-[    ScriptEngine] [ TRAC] [14:40:17.422]  Unloading plugin 'Finetuner'
-[    ScriptEngine] [ TRAC] [14:40:17.424]  Unloading plugin 'Dashboard'
-[    ScriptEngine] [ TRAC] [14:40:17.441]  Unloading plugin 'VehicleState'
-[    ScriptEngine] [ TRAC] [14:40:17.442]  Unloading plugin 'EditorDeveloper'
-[    ScriptEngine] [ TRAC] [14:40:17.445]  Unloading plugin 'Camera'
-[    ScriptEngine] [ TRAC] [14:40:17.445]  Unloading plugin 'UltimateMedalsExtended'
-[    ScriptEngine] [ TRAC] [14:40:17.456]  Unloading plugin 'MLFeedRaceData'
-[   ScriptRuntime] [ TRAC] [14:40:17.456] [MLFeedRaceData]  _Unload, unloading hooks and removing injected ML
-[   ScriptRuntime] [ TRAC] [14:40:17.457] [MLFeedRaceData]  UnregisteredMLHook objects (6) for types: MLHook_Event_ListUids_SliceInfo, MLHook_Event_ListUids_Pair, MLHook_Event_ListUids_Clear, MLHook_Event_ListUids_OrigMapIx, MLHook_Event_ListUids_IsReqActive, MLHook_Event_ListUids_UidsResp
-[   ScriptRuntime] [ TRAC] [14:40:17.457] [MLFeedRaceData]  UnregisteredMLHook objects (9) for types: MLHook_Event_RaceStats_PlayerCP, MLHook_Event_RaceStats_PlayerLeft, MLHook_Event_RaceStats_PlayerRaceTimes, MLHook_Event_RaceStats_PlayerInfo, MLHook_Event_RaceStats_MatchKeyPair, MLHook_Event_RaceStats_COTDQualiInfo, MLHook_Event_RaceStats_LapsNb, MLHook_Event_RaceStats_Warmup, MLHook_Event_RaceStats_PlayerRaceProgression
-[   ScriptRuntime] [ TRAC] [14:40:17.457] [MLFeedRaceData]  UnregisteredMLHook objects (2) for types: MLHook_Event_MLFeedKOs_PlayerStatus, MLHook_Event_MLFeedKOs_MatchKeyPair
-[   ScriptRuntime] [ TRAC] [14:40:17.457] [MLFeedRaceData]  UnregisteredMLHook objects (1) for types: MLHook_Event_TeamsFeed_MatchKeyPair
-[   ScriptRuntime] [ TRAC] [14:40:17.457] [MLFeedRaceData]  UnregisteredMLHook objects (1) for types: TMGame_Record_NewRecord
-[   ScriptRuntime] [ TRAC] [14:40:17.457] [MLFeedRaceData]  UnregisteredMLHook objects (2) for types: MLHook_Event_GhostData, MLHook_Event_GhostData_Removed
-[    ScriptEngine] [ TRAC] [14:40:17.514]  Unloading plugin 'MLHook'
-[    ScriptEngine] [ TRAC] [14:40:17.525]  Unloading plugin 'NadeoServices'
-[    ScriptEngine] [  LOG] [14:40:17.528]  Releasing script context
-[        Platform] [  LOG] [14:40:24.103]  Saving settings
-[           Audio] [  LOG] [14:40:24.103]  Shutting down audio engine
-[    ScriptEngine] [  LOG] [14:40:24.103]  Stopping script engine
-[    ScriptEngine] [  LOG] [14:40:24.103]  Releasing script context
-[        Platform] [  LOG] [14:40:24.103]  Terminating Openplanet..
-[           Audio] [  LOG] [14:40:24.103]  Shutting down audio engine
-[    ScriptEngine] [ERROR] [14:40:24.103]   (0, 0) :  ERR : Object {156}. GC cannot destroy an object of type 'dictionary' as it can't see all references. Current ref count is 1.
+[        Platform] [  LOG] [04:10:16.719]  Openplanet for Trackmania Next x64
+[        Platform] [ TRAC] [04:10:16.719]  (c) Melissa Geels 2016 - 2026
+[        Platform] [ TRAC] [04:10:16.719]  https://openplanet.dev/
+[        Platform] [  LOG] [04:10:16.719]  Openplanet starting on 2026-11-28
+[        Platform] [  LOG] [04:10:16.721]  Engine: 2026-02-02 16:51:19
+[        Platform] [  LOG] [04:10:16.721]  Openplanet: 1.29.14 (next, Public, 6fd4200f)
+[        Platform] [ TRAC] [04:10:16.721]  Identifier: 0x000000006980D607
+[        Platform] [ TRAC] [04:10:16.721]  Process ID: 1124
+[        Platform] [  LOG] [04:10:16.723]  Setting up hook callbacks...
+[        Platform] [  LOG] [04:10:17.584]  Semi entry initialization...
+[        Platform] [  LOG] [04:10:17.584]  Loading settings
+[        Platform] [  LOG] [04:10:17.584]  Update branch: default
+[        Platform] [  LOG] [04:10:19.464]  Finding game window..
+[        Platform] [ TRAC] [04:10:19.464]  Window handle: 00020112 ("Trackmania")
+[        Platform] [  LOG] [04:10:19.466]  Initializing meta...
+[        Platform] [  LOG] [04:10:19.737]  Did not find update to install.
+[     WebServices] [  LOG] [04:10:27.435]  NadeoServices account ID: a694d39f-86c2-4429-87bb-f8d505efa3b6
+[        Platform] [  LOG] [04:10:28.484]  Loop entry initialization...
+[        Platform] [  LOG] [04:10:28.484]  Hooking WndProc...
+[        Platform] [  LOG] [04:10:28.484]  Initializing core commands...
+[        Platform] [  LOG] [04:10:28.484]  Initializing sockets...
+[        Platform] [  LOG] [04:10:28.484]  Adding user library path...
+[        Platform] [  LOG] [04:10:28.484]  Initializing audio...
+[           Audio] [  LOG] [04:10:28.486]  Setting playback device to "Speakers (PulseAudio Output)"
+[        Platform] [  LOG] [04:10:28.496]  Initializing scripting...
+[    ScriptEngine] [  LOG] [04:10:28.601]  Registered 2659 classes
+[        Platform] [ TRAC] [04:10:29.243]  Writing type definitions to file: "C:/users/steamuser/OpenplanetNext/Openplanet.h"
+[        Platform] [  LOG] [04:10:29.280]  Writing json to file: "C:/users/steamuser/OpenplanetNext/OpenplanetNext.json"
+[        Platform] [  LOG] [04:10:29.302]  Dumping Openplanet documentation to C:/users/steamuser/OpenplanetNext/OpenplanetCore.json
+[        Platform] [  LOG] [04:10:29.312]  Initializing overlay...
+[         Overlay] [  LOG] [04:10:29.322]  Loading user style: S:/steamapps/common/Trackmania/Openplanet/DefaultStyle.toml
+[        Platform] [  LOG] [04:10:29.330]  Beginning script engine...
+[    ScriptEngine] [  LOG] [04:10:29.333]  Adding plugins...
+[    ScriptEngine] [ TRAC] [04:10:29.360]  Loaded plugin 'NadeoServices' (version 1.0)
+[    ScriptEngine] [ TRAC] [04:10:29.400]  Loaded zipped plugin 'MLHook' (version 0.5.5)
+[    ScriptEngine] [ TRAC] [04:10:29.467]  Loaded zipped plugin 'MLFeedRaceData' (version 0.6.6)
+[    ScriptEngine] [ TRAC] [04:10:29.507]  Loaded zipped plugin 'UltimateMedalsExtended' (version 1.11)
+[    ScriptEngine] [ TRAC] [04:10:29.512]  Loaded plugin 'Camera' (version 1.0)
+[    ScriptEngine] [ TRAC] [04:10:29.518]  Loaded plugin 'EditorDeveloper' (version 1.0)
+[    ScriptEngine] [ TRAC] [04:10:29.541]  Loaded plugin 'VehicleState' (version 1.0)
+[    ScriptEngine] [ TRAC] [04:10:29.575]  Loaded zipped plugin 'Dashboard' (version 1.9.8)
+[    ScriptEngine] [ TRAC] [04:10:29.583]  Loaded plugin 'Finetuner' (version 1.0)
+[    ScriptEngine] [ TRAC] [04:10:29.605]  Loaded zipped plugin 'SplitSpeeds' (version 2.2.5)
+[    ScriptEngine] [ TRAC] [04:10:29.612]  Loaded plugin 'InfiniteEmbedSize' (version 1.0)
+[    ScriptEngine] [ TRAC] [04:10:29.626]  Loaded zipped plugin 'ak-hints' (version 0.1.9)
+[    ScriptEngine] [ TRAC] [04:10:29.637]  anyghost.op/:/render.as (26, 1) : INFO : Compiling void RenderInterface()
+[    ScriptEngine] [ WARN] [04:10:29.637]  anyghost.op/:/render.as (123, 51) : WARN : The operand is implicitly converted to handle in order to compare them
+[    ScriptEngine] [ TRAC] [04:10:29.641]  Loaded zipped plugin 'anyghost' (version 1.4)
+[    ScriptEngine] [ TRAC] [04:10:29.647]  Loaded plugin 'UsefulInformation' (version 1.0)
+[    ScriptEngine] [ TRAC] [04:10:29.652]  Loaded plugin 'Stats' (version 1.0)
+[    ScriptEngine] [ TRAC] [04:10:29.656]  Loaded plugin 'ClassicMenu' (version 1.1)
+[    ScriptEngine] [ WARN] [04:10:29.657]  Couldn't find optional plugin dependency "ticker" while loading plugin "ChampionMedals"
+[    ScriptEngine] [ TRAC] [04:10:29.692]  Loaded zipped plugin 'ChampionMedals' (version 1.22)
+[   ScriptRuntime] [ TRAC] [04:10:29.859] [ghosts-pp]  Found: 89 91 04 0D 00 00 8B 05 ?? ?? ?? ?? 48 89 7C 24 28 4C 89 7C 24 20 85 C0 74 2D 8B FD 8B F0 at 0x00000001406A216A
+[   ScriptRuntime] [ TRAC] [04:10:29.874] [ghosts-pp]  Found: 03 00 00 F3 0F 11 91 ?? 03 00 00 76 at 0x0000000141076A8D
+[   ScriptRuntime] [ TRAC] [04:10:29.889] [ghosts-pp]  Found: CD CC 4C 3E F3 0F 11 89 ?? 03 00 00 C3 at 0x0000000141075C3D
+[    ScriptEngine] [ TRAC] [04:10:29.890]  Loaded zipped plugin 'ghosts-pp' (version 1.0.0)
+[    ScriptEngine] [ TRAC] [04:10:29.903]  Loaded zipped plugin 'UnintrusiveCheckpointTimer' (version 0.2.7)
+[    ScriptEngine] [ TRAC] [04:10:30.002]  Loaded zipped plugin 'WarriorMedals' (version 1.12.2)
+[    ScriptEngine] [ TRAC] [04:10:30.011]  Loaded plugin 'Controls' (version 1.0)
+[    ScriptEngine] [ TRAC] [04:10:30.051]  Loaded plugin 'PluginManager' (version 1.0)
+[    ScriptEngine] [ TRAC] [04:10:30.063]  Loaded zipped plugin 'Gear-Change-Indicator' (version 1.3)
+[    ScriptEngine] [ TRAC] [04:10:30.076]  Loaded plugin 'Play' (version 1.0)
+[    ScriptEngine] [ WARN] [04:10:30.077]  Couldn't find optional plugin dependency "DuckMedals" while loading plugin "GrindingStats"
+[    ScriptEngine] [ TRAC] [04:10:30.122]  Loaded zipped plugin 'GrindingStats' (version 2.1.12)
+[    ScriptEngine] [ TRAC] [04:10:30.136]  Loaded plugin 'Discord' (version 1.0)
+[    ScriptEngine] [ TRAC] [04:10:30.251]  Loaded zipped plugin 'DiscordRivalryPing' (version 1.3.0)
+[    ScriptEngine] [ TRAC] [04:10:30.303]  Loaded zipped plugin 'Copium' (version 1.4.1)
+[    ScriptEngine] [ TRAC] [04:10:30.317]  Loaded plugin 'BigDecor' (version 1.0)
+[    ScriptEngine] [  LOG] [04:10:30.318]  Adding legacy plugins...
+[    ScriptEngine] [ TRAC] [04:10:30.322]  Loaded legacy plugin 'Plugin_MapAudioFix' (version 1.0)
+[    ScriptEngine] [  LOG] [04:10:30.322]  Plugins added!
+[        Platform] [  LOG] [04:10:30.326]  Initialized!
+[   ScriptRuntime] [  LOG] [04:10:30.351] [InfiniteEmbedSize]  Patched! Backup: "76"
+[   ScriptRuntime] [ TRAC] [04:10:30.393] [ghosts-pp]  ghosts++ checking permissions
+[   ScriptRuntime] [ WARN] [04:10:30.393] [ghosts-pp]  Your edition of the game does not support playing against record ghosts.
+[   ScriptRuntime] [ WARN] [04:10:30.393] [ghosts-pp]  
+[   ScriptRuntime] [ WARN] [04:10:30.393] [ghosts-pp]  This plugin won't work, sorry :(.
+[   ScriptRuntime] [ TRAC] [04:10:30.393] [WarriorMedals]  reading C:/users/steamuser/OpenplanetNext/PluginStorage/WarriorMedals/hidden.json
+[   ScriptRuntime] [ WARN] [04:10:30.393] [WarriorMedals]  Unable to open json file 'C:/users/steamuser/OpenplanetNext/PluginStorage/WarriorMedals/hidden.json': No such file or directory
+[   ScriptRuntime] [ TRAC] [04:10:30.393] [WarriorMedals]  reading C:/users/steamuser/OpenplanetNext/PluginStorage/WarriorMedals/read.json
+[   ScriptRuntime] [ TRAC] [04:10:30.403] [PluginManager]  Checking for plugin updates..
+[   ScriptRuntime] [  LOG] [04:10:30.403] [Discord]  Initializing Discord...
+[   ScriptRuntime] [ TRAC] [04:10:30.404] [DiscordRivalryPing]  Tried to get Discord User - was not ready!
+[   ScriptRuntime] [ TRAC] [04:10:30.404] [Copium]  registering UME medals
+[        Platform] [  LOG] [04:10:30.405]  Handling startup command line...
+[   ScriptRuntime] [ TRAC] [04:10:30.414] [MLFeedRaceData]  registered MLHook event for type: MLHook_Event_ListUids_Pair
+[   ScriptRuntime] [ TRAC] [04:10:30.414] [MLFeedRaceData]  registered MLHook event for type: MLHook_Event_ListUids_Clear
+[   ScriptRuntime] [ TRAC] [04:10:30.414] [MLFeedRaceData]  registered MLHook event for type: MLHook_Event_ListUids_IsReqActive
+[   ScriptRuntime] [ TRAC] [04:10:30.414] [MLFeedRaceData]  registered MLHook event for type: MLHook_Event_ListUids_SliceInfo
+[   ScriptRuntime] [ TRAC] [04:10:30.414] [MLFeedRaceData]  registered MLHook event for type: MLHook_Event_ListUids_OrigMapIx
+[   ScriptRuntime] [ TRAC] [04:10:30.414] [MLFeedRaceData]  registered MLHook event for type: MLHook_Event_ListUids_UidsResp
+[   ScriptRuntime] [ERROR] [04:10:30.418] [UnintrusiveCheckpointTimer]  DEPRECATED: Do not use the Draw namespace anymore! GetWidth and GetHeight have moved to the Display namespace.
+[   ScriptRuntime] [ERROR] [04:10:30.418] [UnintrusiveCheckpointTimer]      #0  void Internal::ReportDrawSizeDeprecation() (S:/steamapps/common/Trackmania/Openplanet/Scripts/Compatibility.as line 63)
+[   ScriptRuntime] [ERROR] [04:10:30.418] [UnintrusiveCheckpointTimer]      #1  int Draw::GetHeight() (S:/steamapps/common/Trackmania/Openplanet/Scripts/Compatibility.as line 153)
+[   ScriptRuntime] [ERROR] [04:10:30.418] [UnintrusiveCheckpointTimer]      #2  vec2 GetScreen() (UnintrusiveCheckpointTimer.op/:/CustomPos.as line 82)
+[   ScriptRuntime] [ERROR] [04:10:30.418] [UnintrusiveCheckpointTimer]      #3  void RenderEarly() (UnintrusiveCheckpointTimer.op/:/CustomPos.as line 69)
+[   ScriptRuntime] [ TRAC] [04:10:30.421] [NadeoServices]  Waiting for existing token request to finish
+[   ScriptRuntime] [ TRAC] [04:10:30.421] [MLFeedRaceData]  registered MLHook event for type: MLHook_Event_RaceStats_PlayerCP
+[   ScriptRuntime] [ TRAC] [04:10:30.421] [MLFeedRaceData]  registered MLHook event for type: MLHook_Event_RaceStats_PlayerLeft
+[   ScriptRuntime] [ TRAC] [04:10:30.421] [MLFeedRaceData]  registered MLHook event for type: MLHook_Event_RaceStats_PlayerRaceTimes
+[   ScriptRuntime] [ TRAC] [04:10:30.421] [MLFeedRaceData]  registered MLHook event for type: MLHook_Event_RaceStats_PlayerInfo
+[   ScriptRuntime] [ TRAC] [04:10:30.421] [MLFeedRaceData]  registered MLHook event for type: MLHook_Event_RaceStats_MatchKeyPair
+[   ScriptRuntime] [ TRAC] [04:10:30.421] [MLFeedRaceData]  registered MLHook event for type: MLHook_Event_RaceStats_COTDQualiInfo
+[   ScriptRuntime] [ TRAC] [04:10:30.421] [MLFeedRaceData]  registered MLHook event for type: MLHook_Event_RaceStats_LapsNb
+[   ScriptRuntime] [ TRAC] [04:10:30.421] [MLFeedRaceData]  registered MLHook event for type: MLHook_Event_RaceStats_Warmup
+[   ScriptRuntime] [ TRAC] [04:10:30.421] [MLFeedRaceData]  registered MLHook event for type: MLHook_Event_RaceStats_PlayerRaceProgression
+[   ScriptRuntime] [ TRAC] [04:10:30.421] [MLFeedRaceData]  registered MLHook event for type: MLHook_Event_MLFeedKOs_PlayerStatus
+[   ScriptRuntime] [ TRAC] [04:10:30.421] [MLFeedRaceData]  registered MLHook event for type: MLHook_Event_MLFeedKOs_MatchKeyPair
+[   ScriptRuntime] [ TRAC] [04:10:30.421] [MLFeedRaceData]  registered MLHook event for type: MLHook_Event_TeamsFeed_MatchKeyPair
+[   ScriptRuntime] [ TRAC] [04:10:30.421] [MLFeedRaceData]  registered MLHook event for type: TMGame_Record_NewRecord
+[   ScriptRuntime] [ TRAC] [04:10:30.421] [MLFeedRaceData]  registered MLHook event for type: MLHook_Event_GhostData
+[   ScriptRuntime] [ TRAC] [04:10:30.421] [MLFeedRaceData]  registered MLHook event for type: MLHook_Event_GhostData_Removed
+[   ScriptRuntime] [ TRAC] [04:10:30.421] [WarriorMedals]  getting token 1...
+[   ScriptRuntime] [ TRAC] [04:10:30.914] [DiscordRivalryPing]  Tried to get Discord User - was not ready!
+[   ScriptRuntime] [ TRAC] [04:10:31.415] [DiscordRivalryPing]  Tried to get Discord User - was not ready!
+[   ScriptRuntime] [ TRAC] [04:10:31.928] [DiscordRivalryPing]  Tried to get Discord User - was not ready!
+[   ScriptRuntime] [ TRAC] [04:10:32.431] [NadeoServices]  Requesting token for audience "NadeoLiveServices"
+[   ScriptRuntime] [ TRAC] [04:10:32.432] [DiscordRivalryPing]  Tried to get Discord User - was not ready!
+[   ScriptRuntime] [ TRAC] [04:10:32.682] [PluginManager]  No plugin updates found!
+[   ScriptRuntime] [ TRAC] [04:10:32.774] [NadeoServices]  Got token for audience "NadeoLiveServices"
+[   ScriptRuntime] [ TRAC] [04:10:32.933] [DiscordRivalryPing]  Tried to get Discord User - was not ready!
+[   ScriptRuntime] [ TRAC] [04:10:33.436] [DiscordRivalryPing]  Tried to get Discord User - was not ready!
+[   ScriptRuntime] [ TRAC] [04:10:33.938] [DiscordRivalryPing]  Tried to get Discord User - was not ready!
+[   ScriptRuntime] [ TRAC] [04:10:34.449] [DiscordRivalryPing]  Tried to get Discord User - was not ready!
+[   ScriptRuntime] [ TRAC] [04:10:34.958] [DiscordRivalryPing]  Tried to get Discord User - was not ready!
+[   ScriptRuntime] [ TRAC] [04:10:36.569] [WarriorMedals]  got token 1, getting token 2...
+[   ScriptRuntime] [ TRAC] [04:10:37.918] [WarriorMedals]  configs: 4
+[   ScriptRuntime] [ TRAC] [04:10:37.918] [WarriorMedals]  got token 2
+[   ScriptRuntime] [ TRAC] [04:10:37.931] [WarriorMedals]  registering UME medal
+[   ScriptRuntime] [ TRAC] [04:10:37.931] [WarriorMedals]  getting all map infos
+[   ScriptRuntime] [ TRAC] [04:10:39.219] [WarriorMedals]  next request: 2026-11-28 20:00:00
+[   ScriptRuntime] [ TRAC] [04:10:39.376] [WarriorMedals]  got all map infos after 1445ms
+[   ScriptRuntime] [ TRAC] [04:10:39.376] [WarriorMedals]  reading PBs from file
+[   ScriptRuntime] [ TRAC] [04:10:39.382] [WarriorMedals]  read all PBs (282) after 6ms
+[   ScriptRuntime] [ TRAC] [04:10:39.382] [WarriorMedals]  building campaigns
+[   ScriptRuntime] [ TRAC] [04:10:39.414] [WarriorMedals]  building campaigns done after 32ms
+[   ScriptRuntime] [ TRAC] [04:10:39.415] [WarriorMedals]  sorting campaigns and maps
+[   ScriptRuntime] [ TRAC] [04:10:39.471] [WarriorMedals]  sorting campaigns and maps done after 56ms
+[   ScriptRuntime] [ TRAC] [04:10:39.471] [WarriorMedals]  setting totals
+[   ScriptRuntime] [ TRAC] [04:10:39.481] [WarriorMedals]  setting totals done after 9ms
+[   ScriptRuntime] [ TRAC] [04:12:21.010] [MLFeedRaceData]  MLFeedKOs: GM change from:  to TM_Campaign_Local
+[   ScriptRuntime] [  LOG] [04:12:24.032] [GrindingStats]  Loading data & starting coroutines for map "ypPmohQofd72MyTsIsijKfrJH98"
+[   ScriptRuntime] [  LOG] [04:12:24.033] [GrindingStats]  Read finishes 7 resets 12 time 251298 respawns 11
+[   ScriptRuntime] [  LOG] [04:12:24.033] [GrindingStats]  medals [{"medal":0,"achieved":true,"achieved_time":"      98071"},{"medal":1,"achieved":true,"achieved_time":"      98071"},{"medal":2,"achieved":true,"achieved_time":"      98071"},{"medal":3,"achieved":true,"achieved_time":"      98071"},{"medal":4,"achieved":false,"achieved_time":"          0"},{"medal":5,"achieved":false,"achieved_time":"          0"}]
+[   ScriptRuntime] [  LOG] [04:12:24.033] [GrindingStats]  from C:/users/steamuser/OpenplanetNext/PluginStorage/GrindingStats/data/ypPmohQofd72MyTsIsijKfrJH98.json
+[   ScriptRuntime] [ TRAC] [04:12:24.516] [DiscordRivalryPing]  Nadeo request failed with HTTP 403: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[ypPmohQofd72MyTsIsijKfrJH98]=20808 ["club_Join:error-notAllowed"]
+[   ScriptRuntime] [ERROR] [04:12:24.923] [Gear-Change-Indicator]  DEPRECATED: Do not use the Draw namespace anymore! GetWidth and GetHeight have moved to the Display namespace.
+[   ScriptRuntime] [ERROR] [04:12:24.923] [Gear-Change-Indicator]      #0  void Internal::ReportDrawSizeDeprecation() (S:/steamapps/common/Trackmania/Openplanet/Scripts/Compatibility.as line 63)
+[   ScriptRuntime] [ERROR] [04:12:24.923] [Gear-Change-Indicator]      #1  int Draw::GetHeight() (S:/steamapps/common/Trackmania/Openplanet/Scripts/Compatibility.as line 153)
+[   ScriptRuntime] [ERROR] [04:12:24.923] [Gear-Change-Indicator]      #2  void Render() (Gear-Change-Indicator.op/:/Main.as line 30)
+[   ScriptRuntime] [  LOG] [04:12:24.967] [Dashboard]  Wrote finishes 7 resets 13 time 251298 respawns 11
+[   ScriptRuntime] [  LOG] [04:12:24.967] [Dashboard]  medals [{"medal":0,"achieved":true,"achieved_time":"      98071"},{"medal":1,"achieved":true,"achieved_time":"      98071"},{"medal":2,"achieved":true,"achieved_time":"      98071"},{"medal":3,"achieved":true,"achieved_time":"      98071"},{"medal":4,"achieved":false,"achieved_time":"          0"},{"medal":5,"achieved":false,"achieved_time":"          0"}]
+[   ScriptRuntime] [  LOG] [04:12:24.967] [Dashboard]  to C:/users/steamuser/OpenplanetNext/PluginStorage/GrindingStats/data/ypPmohQofd72MyTsIsijKfrJH98.json
+[   ScriptRuntime] [ TRAC] [04:12:25.009] [MLHook]  MLHook preparing 8 outbound messages to ML
+[   ScriptRuntime] [ TRAC] [04:12:25.848] [DiscordRivalryPing]  Nadeo request failed with HTTP 403: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[ypPmohQofd72MyTsIsijKfrJH98]=20808 ["club_Join:error-notAllowed"]
+[   ScriptRuntime] [ TRAC] [04:12:27.065] [DiscordRivalryPing]  Nadeo request failed with HTTP 403: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[ypPmohQofd72MyTsIsijKfrJH98]=20808 ["club_Join:error-notAllowed"]
+[   ScriptRuntime] [ TRAC] [04:12:27.073] [DiscordRivalryPing]  Nadeo POST request exhausted retries: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[ypPmohQofd72MyTsIsijKfrJH98]=20808
+[   ScriptRuntime] [ TRAC] [04:12:27.073] [DiscordRivalryPing]  Club leaderboard request failed or returned an unexpected response for club 117364 map ypPmohQofd72MyTsIsijKfrJH98: {}
+[   ScriptRuntime] [  LOG] [04:12:28.148] [SplitSpeeds]  V2: Loaded splits from file, online: true, time: 20809, cp count: 4
+[   ScriptRuntime] [  LOG] [04:12:28.148] [SplitSpeeds]  Map switched to ypPmohQofd72MyTsIsijKfrJH98, pb = 20809
+[   ScriptRuntime] [ERROR] [04:12:29.948] [ak-hints]  DEPRECATED: Do not use the Draw namespace anymore! GetWidth and GetHeight have moved to the Display namespace.
+[   ScriptRuntime] [ERROR] [04:12:29.948] [ak-hints]      #0  void Internal::ReportDrawSizeDeprecation() (S:/steamapps/common/Trackmania/Openplanet/Scripts/Compatibility.as line 63)
+[   ScriptRuntime] [ERROR] [04:12:29.948] [ak-hints]      #1  int Draw::GetHeight() (S:/steamapps/common/Trackmania/Openplanet/Scripts/Compatibility.as line 153)
+[   ScriptRuntime] [ERROR] [04:12:29.948] [ak-hints]      #2  void Render() (ak-hints.op/:/Main.as line 140)
+[   ScriptRuntime] [ TRAC] [04:14:02.969] [Copium]  new best time: 0:20.614
+[   ScriptRuntime] [ TRAC] [04:14:34.940] [Copium]  new best time: 0:20.535
+[   ScriptRuntime] [  LOG] [04:16:46.068] [SplitSpeeds]  ToFile! time: 20660, C:/users/steamuser/OpenplanetNext/PluginStorage/SplitSpeeds/ypPmohQofd72MyTsIsijKfrJH98.json
+[   ScriptRuntime] [ TRAC] [04:16:46.243] [DiscordRivalryPing]  New PB: 20808 -> 20660
+[   ScriptRuntime] [ TRAC] [04:16:46.627] [WarriorMedals]  new pb: 0:20.660
+[   ScriptRuntime] [ TRAC] [04:16:46.627] [WarriorMedals]  setting totals
+[   ScriptRuntime] [ TRAC] [04:16:46.636] [WarriorMedals]  setting totals done after 10ms
+[   ScriptRuntime] [ TRAC] [04:16:47.566] [DiscordRivalryPing]  {"score":20660,"zones":[{"zoneId":"301e1b69-7e13-11e8-8060-e284abfd2bc4","zoneName":"World","ranking":{"position":63606,"length":0}},{"zoneId":"301e237a-7e13-11e8-8060-e284abfd2bc4","zoneName":"Oceania","ranking":{"position":2717,"length":0}},{"zoneId":"301e2dc2-7e13-11e8-8060-e284abfd2bc4","zoneName":"Australia","ranking":{"position":2142,"length":0}},{"zoneId":"301e2e52-7e13-11e8-8060-e284abfd2bc4","zoneName":"Australian Capital Territory","ranking":{"position":71,"length":0}}],"mapUid":"ypPmohQofd72MyTsIsijKfrJH98","groupUid":"Personal_Best"}
+[   ScriptRuntime] [ TRAC] [04:16:47.566] [DiscordRivalryPing]  weekly-shorts campaign data is null or has ended, fetching new campaign data for 
+[   ScriptRuntime] [ TRAC] [04:16:51.657] [DiscordRivalryPing]  Nadeo request failed with HTTP 403: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[ypPmohQofd72MyTsIsijKfrJH98]=20808 ["club_Join:error-notAllowed"]
+[   ScriptRuntime] [ TRAC] [04:16:52.998] [DiscordRivalryPing]  Nadeo request failed with HTTP 403: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[ypPmohQofd72MyTsIsijKfrJH98]=20808 ["club_Join:error-notAllowed"]
+[   ScriptRuntime] [ TRAC] [04:16:54.333] [DiscordRivalryPing]  Nadeo request failed with HTTP 403: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[ypPmohQofd72MyTsIsijKfrJH98]=20808 ["club_Join:error-notAllowed"]
+[   ScriptRuntime] [ TRAC] [04:16:54.341] [DiscordRivalryPing]  Nadeo POST request exhausted retries: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[ypPmohQofd72MyTsIsijKfrJH98]=20808
+[   ScriptRuntime] [ TRAC] [04:16:54.341] [DiscordRivalryPing]  Club leaderboard request failed or returned an unexpected response for club 117364 map ypPmohQofd72MyTsIsijKfrJH98: {}
+[   ScriptRuntime] [ TRAC] [04:16:55.549] [DiscordRivalryPing]  Nadeo request failed with HTTP 403: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[ypPmohQofd72MyTsIsijKfrJH98]=20660 ["club_Join:error-notAllowed"]
+[   ScriptRuntime] [ TRAC] [04:16:56.783] [DiscordRivalryPing]  Nadeo request failed with HTTP 403: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[ypPmohQofd72MyTsIsijKfrJH98]=20660 ["club_Join:error-notAllowed"]
+[   ScriptRuntime] [ TRAC] [04:16:58.011] [DiscordRivalryPing]  Nadeo request failed with HTTP 403: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[ypPmohQofd72MyTsIsijKfrJH98]=20660 ["club_Join:error-notAllowed"]
+[   ScriptRuntime] [ TRAC] [04:16:58.019] [DiscordRivalryPing]  Nadeo POST request exhausted retries: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[ypPmohQofd72MyTsIsijKfrJH98]=20660
+[   ScriptRuntime] [ TRAC] [04:16:58.019] [DiscordRivalryPing]  Club leaderboard request failed or returned an unexpected response for club 117364 map ypPmohQofd72MyTsIsijKfrJH98: {}
+[   ScriptRuntime] [ TRAC] [04:16:58.020] [DiscordRivalryPing]  Club Discord Rivalry Position: 0 -> 0
+[   ScriptRuntime] [ TRAC] [04:17:00.022] [DiscordRivalryPing]  official campaign data is null or has ended, fetching new campaign data for 
+[   ScriptRuntime] [ TRAC] [04:17:02.139] [DiscordRivalryPing]  Sent webhook Discord Rivalry to Discord
+[   ScriptRuntime] [  LOG] [04:17:14.923] [GrindingStats]  Saving data & stopping coroutines for map "ypPmohQofd72MyTsIsijKfrJH98"
+[   ScriptRuntime] [  LOG] [04:17:14.923] [GrindingStats]  Wrote finishes 11 resets 24 time 494054 respawns 28
+[   ScriptRuntime] [  LOG] [04:17:14.923] [GrindingStats]  medals [{"medal":0,"achieved":true,"achieved_time":"      98071"},{"medal":1,"achieved":true,"achieved_time":"      98071"},{"medal":2,"achieved":true,"achieved_time":"      98071"},{"medal":3,"achieved":true,"achieved_time":"      98071"},{"medal":4,"achieved":true,"achieved_time":"     491157"},{"medal":5,"achieved":false,"achieved_time":"          0"}]
+[   ScriptRuntime] [  LOG] [04:17:14.923] [GrindingStats]  to C:/users/steamuser/OpenplanetNext/PluginStorage/GrindingStats/data/ypPmohQofd72MyTsIsijKfrJH98.json
+[   ScriptRuntime] [ TRAC] [04:17:14.946] [MLHook]  MLHook preparing 2 outbound messages to ML
+[   ScriptRuntime] [ TRAC] [04:17:15.289] [MLFeedRaceData]  MLFeedKOs: GM change from: TM_Campaign_Local to 
+[        Platform] [  LOG] [04:17:48.673]  Saving settings
+[   ScriptRuntime] [ TRAC] [04:17:58.916] [MLFeedRaceData]  MLFeedKOs: GM change from:  to TM_Campaign_Local
+[   ScriptRuntime] [ERROR] [04:17:59.562] [anyghost]  Script exception: Null pointer access
+[   ScriptRuntime] [ERROR] [04:17:59.562] [anyghost]    anyghost.op/:/render.as (line 47, column 9)
+[   ScriptRuntime] [ERROR] [04:17:59.562] [anyghost]      #0  void RenderInterface() (anyghost.op/:/render.as line 47)
+[   ScriptRuntime] [ WARN] [04:17:59.562]  Unrolling dangling script UI stack: anyghost.op/:/render.as line 40
+[   ScriptRuntime] [ WARN] [04:17:59.562]  Unrolling dangling script UI stack: anyghost.op/:/render.as line 34
+[   ScriptRuntime] [  LOG] [04:17:59.834] [GrindingStats]  Loading data & starting coroutines for map "ypPmohQofd72MyTsIsijKfrJH98"
+[   ScriptRuntime] [  LOG] [04:17:59.835] [GrindingStats]  Read finishes 11 resets 24 time 494054 respawns 28
+[   ScriptRuntime] [  LOG] [04:17:59.835] [GrindingStats]  medals [{"medal":0,"achieved":true,"achieved_time":"      98071"},{"medal":1,"achieved":true,"achieved_time":"      98071"},{"medal":2,"achieved":true,"achieved_time":"      98071"},{"medal":3,"achieved":true,"achieved_time":"      98071"},{"medal":4,"achieved":true,"achieved_time":"     491157"},{"medal":5,"achieved":false,"achieved_time":"          0"}]
+[   ScriptRuntime] [  LOG] [04:17:59.835] [GrindingStats]  from C:/users/steamuser/OpenplanetNext/PluginStorage/GrindingStats/data/ypPmohQofd72MyTsIsijKfrJH98.json
+[   ScriptRuntime] [  LOG] [04:18:00.226] [Discord]  Wrote finishes 11 resets 24 time 494054 respawns 28
+[   ScriptRuntime] [  LOG] [04:18:00.226] [Discord]  medals [{"medal":0,"achieved":true,"achieved_time":"      98071"},{"medal":1,"achieved":true,"achieved_time":"      98071"},{"medal":2,"achieved":true,"achieved_time":"      98071"},{"medal":3,"achieved":true,"achieved_time":"      98071"},{"medal":4,"achieved":true,"achieved_time":"     491157"},{"medal":5,"achieved":false,"achieved_time":"          0"}]
+[   ScriptRuntime] [  LOG] [04:18:00.226] [Discord]  to C:/users/steamuser/OpenplanetNext/PluginStorage/GrindingStats/data/ypPmohQofd72MyTsIsijKfrJH98.json
+[   ScriptRuntime] [ TRAC] [04:18:00.787] [MLHook]  MLHook preparing 6 outbound messages to ML
+[   ScriptRuntime] [  LOG] [04:20:15.932] [SplitSpeeds]  ToFile! time: 20575, C:/users/steamuser/OpenplanetNext/PluginStorage/SplitSpeeds/ypPmohQofd72MyTsIsijKfrJH98.json
+[   ScriptRuntime] [ TRAC] [04:20:16.820] [DiscordRivalryPing]  New PB: 20660 -> 20575
+[   ScriptRuntime] [ TRAC] [04:20:17.386] [WarriorMedals]  new pb: 0:20.575
+[   ScriptRuntime] [ TRAC] [04:20:17.386] [WarriorMedals]  setting totals
+[   ScriptRuntime] [ TRAC] [04:20:17.396] [WarriorMedals]  setting totals done after 9ms
+[   ScriptRuntime] [ TRAC] [04:20:18.025] [DiscordRivalryPing]  {"score":20575,"zones":[{"zoneId":"301e1b69-7e13-11e8-8060-e284abfd2bc4","zoneName":"World","ranking":{"position":57865,"length":0}},{"zoneId":"301e237a-7e13-11e8-8060-e284abfd2bc4","zoneName":"Oceania","ranking":{"position":2461,"length":0}},{"zoneId":"301e2dc2-7e13-11e8-8060-e284abfd2bc4","zoneName":"Australia","ranking":{"position":1942,"length":0}},{"zoneId":"301e2e52-7e13-11e8-8060-e284abfd2bc4","zoneName":"Australian Capital Territory","ranking":{"position":67,"length":0}}],"mapUid":"ypPmohQofd72MyTsIsijKfrJH98","groupUid":"Personal_Best"}
+[   ScriptRuntime] [  LOG] [04:20:20.273] [GrindingStats]  Saving data & stopping coroutines for map "ypPmohQofd72MyTsIsijKfrJH98"
+[   ScriptRuntime] [  LOG] [04:20:20.273] [GrindingStats]  Wrote finishes 14 resets 31 time 617118 respawns 33
+[   ScriptRuntime] [  LOG] [04:20:20.273] [GrindingStats]  medals [{"medal":0,"achieved":true,"achieved_time":"      98071"},{"medal":1,"achieved":true,"achieved_time":"      98071"},{"medal":2,"achieved":true,"achieved_time":"      98071"},{"medal":3,"achieved":true,"achieved_time":"      98071"},{"medal":4,"achieved":true,"achieved_time":"     491157"},{"medal":5,"achieved":false,"achieved_time":"          0"}]
+[   ScriptRuntime] [  LOG] [04:20:20.273] [GrindingStats]  to C:/users/steamuser/OpenplanetNext/PluginStorage/GrindingStats/data/ypPmohQofd72MyTsIsijKfrJH98.json
+[   ScriptRuntime] [ TRAC] [04:20:20.288] [MLHook]  MLHook preparing 2 outbound messages to ML
+[   ScriptRuntime] [ TRAC] [04:20:21.606] [DiscordRivalryPing]  Nadeo request failed with HTTP 403: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[ypPmohQofd72MyTsIsijKfrJH98]=20660 ["club_Join:error-notAllowed"]
+[   ScriptRuntime] [  LOG] [04:20:22.172] [GrindingStats]  Loading data & starting coroutines for map "kG3Rv5UyAgqu9e05ive6SIOei59"
+[   ScriptRuntime] [  LOG] [04:20:22.173] [GrindingStats]  Read finishes 1 resets 3 time 44238 respawns 2
+[   ScriptRuntime] [  LOG] [04:20:22.173] [GrindingStats]  medals [{"medal":0,"achieved":true,"achieved_time":"      42033"},{"medal":1,"achieved":true,"achieved_time":"      42033"},{"medal":2,"achieved":true,"achieved_time":"      42033"},{"medal":3,"achieved":true,"achieved_time":"      42033"},{"medal":4,"achieved":false,"achieved_time":"          0"},{"medal":5,"achieved":false,"achieved_time":"          0"}]
+[   ScriptRuntime] [  LOG] [04:20:22.173] [GrindingStats]  from C:/users/steamuser/OpenplanetNext/PluginStorage/GrindingStats/data/kG3Rv5UyAgqu9e05ive6SIOei59.json
+[   ScriptRuntime] [ TRAC] [04:20:22.180] [MLHook]  MLHook preparing 2 outbound messages to ML
+[   ScriptRuntime] [  LOG] [04:20:22.677] [Dashboard]  Wrote finishes 1 resets 4 time 44238 respawns 2
+[   ScriptRuntime] [  LOG] [04:20:22.677] [Dashboard]  medals [{"medal":0,"achieved":true,"achieved_time":"      42033"},{"medal":1,"achieved":true,"achieved_time":"      42033"},{"medal":2,"achieved":true,"achieved_time":"      42033"},{"medal":3,"achieved":true,"achieved_time":"      42033"},{"medal":4,"achieved":false,"achieved_time":"          0"},{"medal":5,"achieved":false,"achieved_time":"          0"}]
+[   ScriptRuntime] [  LOG] [04:20:22.677] [Dashboard]  to C:/users/steamuser/OpenplanetNext/PluginStorage/GrindingStats/data/kG3Rv5UyAgqu9e05ive6SIOei59.json
+[   ScriptRuntime] [ TRAC] [04:20:23.140] [DiscordRivalryPing]  Nadeo request failed with HTTP 403: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[ypPmohQofd72MyTsIsijKfrJH98]=20660 ["club_Join:error-notAllowed"]
+[   ScriptRuntime] [  LOG] [04:20:23.942] [SplitSpeeds]  V2: Loaded splits from file, online: false, time: 22182, cp count: 5
+[   ScriptRuntime] [  LOG] [04:20:23.942] [SplitSpeeds]  Map switched to kG3Rv5UyAgqu9e05ive6SIOei59, pb = 22182
+[   ScriptRuntime] [ TRAC] [04:20:24.358] [DiscordRivalryPing]  Nadeo request failed with HTTP 403: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[ypPmohQofd72MyTsIsijKfrJH98]=20660 ["club_Join:error-notAllowed"]
+[   ScriptRuntime] [ TRAC] [04:20:24.367] [DiscordRivalryPing]  Nadeo POST request exhausted retries: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[ypPmohQofd72MyTsIsijKfrJH98]=20660
+[   ScriptRuntime] [ TRAC] [04:20:24.367] [DiscordRivalryPing]  Club leaderboard request failed or returned an unexpected response for club 117364 map ypPmohQofd72MyTsIsijKfrJH98: {}
+[   ScriptRuntime] [ TRAC] [04:20:25.592] [DiscordRivalryPing]  Nadeo request failed with HTTP 403: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[ypPmohQofd72MyTsIsijKfrJH98]=20575 ["club_Join:error-notAllowed"]
+[   ScriptRuntime] [ TRAC] [04:20:26.933] [DiscordRivalryPing]  Nadeo request failed with HTTP 403: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[ypPmohQofd72MyTsIsijKfrJH98]=20575 ["club_Join:error-notAllowed"]
+[   ScriptRuntime] [ TRAC] [04:20:28.267] [DiscordRivalryPing]  Nadeo request failed with HTTP 403: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[ypPmohQofd72MyTsIsijKfrJH98]=20575 ["club_Join:error-notAllowed"]
+[   ScriptRuntime] [ TRAC] [04:20:28.275] [DiscordRivalryPing]  Nadeo POST request exhausted retries: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[ypPmohQofd72MyTsIsijKfrJH98]=20575
+[   ScriptRuntime] [ TRAC] [04:20:28.275] [DiscordRivalryPing]  Club leaderboard request failed or returned an unexpected response for club 117364 map ypPmohQofd72MyTsIsijKfrJH98: {}
+[   ScriptRuntime] [ TRAC] [04:20:28.275] [DiscordRivalryPing]  Club Discord Rivalry Position: 0 -> 0
+[   ScriptRuntime] [ TRAC] [04:20:30.392] [DiscordRivalryPing]  Sent webhook Discord Rivalry to Discord
+[   ScriptRuntime] [ TRAC] [04:20:32.607] [DiscordRivalryPing]  Nadeo request failed with HTTP 403: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[kG3Rv5UyAgqu9e05ive6SIOei59]=22182 ["club_Join:error-notAllowed"]
+[   ScriptRuntime] [ TRAC] [04:20:33.832] [DiscordRivalryPing]  Nadeo request failed with HTTP 403: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[kG3Rv5UyAgqu9e05ive6SIOei59]=22182 ["club_Join:error-notAllowed"]
+[   ScriptRuntime] [ TRAC] [04:20:35.165] [DiscordRivalryPing]  Nadeo request failed with HTTP 403: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[kG3Rv5UyAgqu9e05ive6SIOei59]=22182 ["club_Join:error-notAllowed"]
+[   ScriptRuntime] [ TRAC] [04:20:35.174] [DiscordRivalryPing]  Nadeo POST request exhausted retries: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[kG3Rv5UyAgqu9e05ive6SIOei59]=22182
+[   ScriptRuntime] [ TRAC] [04:20:35.174] [DiscordRivalryPing]  Club leaderboard request failed or returned an unexpected response for club 117364 map kG3Rv5UyAgqu9e05ive6SIOei59: {}
+[   ScriptRuntime] [  LOG] [04:22:14.847] [SplitSpeeds]  ToFile! time: 21866, C:/users/steamuser/OpenplanetNext/PluginStorage/SplitSpeeds/kG3Rv5UyAgqu9e05ive6SIOei59.json
+[   ScriptRuntime] [ TRAC] [04:22:15.580] [DiscordRivalryPing]  New PB: 22182 -> 21866
+[   ScriptRuntime] [ TRAC] [04:22:16.222] [WarriorMedals]  new pb: 0:21.866
+[   ScriptRuntime] [ TRAC] [04:22:16.222] [WarriorMedals]  setting totals
+[   ScriptRuntime] [ TRAC] [04:22:16.232] [WarriorMedals]  setting totals done after 9ms
+[   ScriptRuntime] [ TRAC] [04:22:16.887] [DiscordRivalryPing]  {"score":21866,"zones":[{"zoneId":"301e1b69-7e13-11e8-8060-e284abfd2bc4","zoneName":"World","ranking":{"position":86029,"length":0}},{"zoneId":"301e237a-7e13-11e8-8060-e284abfd2bc4","zoneName":"Oceania","ranking":{"position":3478,"length":0}},{"zoneId":"301e2dc2-7e13-11e8-8060-e284abfd2bc4","zoneName":"Australia","ranking":{"position":2721,"length":0}},{"zoneId":"301e2e52-7e13-11e8-8060-e284abfd2bc4","zoneName":"Australian Capital Territory","ranking":{"position":92,"length":0}}],"mapUid":"kG3Rv5UyAgqu9e05ive6SIOei59","groupUid":"Personal_Best"}
+[   ScriptRuntime] [ TRAC] [04:22:19.642] [DiscordRivalryPing]  Nadeo request failed with HTTP 403: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[kG3Rv5UyAgqu9e05ive6SIOei59]=22182 ["club_Join:error-notAllowed"]
+[   ScriptRuntime] [ TRAC] [04:22:20.984] [DiscordRivalryPing]  Nadeo request failed with HTTP 403: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[kG3Rv5UyAgqu9e05ive6SIOei59]=22182 ["club_Join:error-notAllowed"]
+[   ScriptRuntime] [ TRAC] [04:22:22.200] [DiscordRivalryPing]  Nadeo request failed with HTTP 403: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[kG3Rv5UyAgqu9e05ive6SIOei59]=22182 ["club_Join:error-notAllowed"]
+[   ScriptRuntime] [ TRAC] [04:22:22.209] [DiscordRivalryPing]  Nadeo POST request exhausted retries: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[kG3Rv5UyAgqu9e05ive6SIOei59]=22182
+[   ScriptRuntime] [ TRAC] [04:22:22.209] [DiscordRivalryPing]  Club leaderboard request failed or returned an unexpected response for club 117364 map kG3Rv5UyAgqu9e05ive6SIOei59: {}
+[   ScriptRuntime] [ TRAC] [04:22:23.435] [DiscordRivalryPing]  Nadeo request failed with HTTP 403: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[kG3Rv5UyAgqu9e05ive6SIOei59]=21866 ["club_Join:error-notAllowed"]
+[   ScriptRuntime] [ TRAC] [04:22:24.768] [DiscordRivalryPing]  Nadeo request failed with HTTP 403: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[kG3Rv5UyAgqu9e05ive6SIOei59]=21866 ["club_Join:error-notAllowed"]
+[   ScriptRuntime] [ TRAC] [04:22:25.993] [DiscordRivalryPing]  Nadeo request failed with HTTP 403: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[kG3Rv5UyAgqu9e05ive6SIOei59]=21866 ["club_Join:error-notAllowed"]
+[   ScriptRuntime] [ TRAC] [04:22:26.002] [DiscordRivalryPing]  Nadeo POST request exhausted retries: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[kG3Rv5UyAgqu9e05ive6SIOei59]=21866
+[   ScriptRuntime] [ TRAC] [04:22:26.002] [DiscordRivalryPing]  Club leaderboard request failed or returned an unexpected response for club 117364 map kG3Rv5UyAgqu9e05ive6SIOei59: {}
+[   ScriptRuntime] [ TRAC] [04:22:26.002] [DiscordRivalryPing]  Club Discord Rivalry Position: 0 -> 0
+[   ScriptRuntime] [ TRAC] [04:22:27.643] [DiscordRivalryPing]  Sent webhook Discord Rivalry to Discord
+[   ScriptRuntime] [  LOG] [04:23:43.163] [SplitSpeeds]  ToFile! time: 21778, C:/users/steamuser/OpenplanetNext/PluginStorage/SplitSpeeds/kG3Rv5UyAgqu9e05ive6SIOei59.json
+[   ScriptRuntime] [ TRAC] [04:23:43.922] [DiscordRivalryPing]  New PB: 21866 -> 21778
+[   ScriptRuntime] [ TRAC] [04:23:44.055] [WarriorMedals]  new pb: 0:21.778
+[   ScriptRuntime] [ TRAC] [04:23:44.055] [WarriorMedals]  setting totals
+[   ScriptRuntime] [ TRAC] [04:23:44.065] [WarriorMedals]  setting totals done after 10ms
+[   ScriptRuntime] [ TRAC] [04:23:45.237] [DiscordRivalryPing]  {"score":21778,"zones":[{"zoneId":"301e1b69-7e13-11e8-8060-e284abfd2bc4","zoneName":"World","ranking":{"position":57113,"length":0}},{"zoneId":"301e237a-7e13-11e8-8060-e284abfd2bc4","zoneName":"Oceania","ranking":{"position":2302,"length":0}},{"zoneId":"301e2dc2-7e13-11e8-8060-e284abfd2bc4","zoneName":"Australia","ranking":{"position":1795,"length":0}},{"zoneId":"301e2e52-7e13-11e8-8060-e284abfd2bc4","zoneName":"Australian Capital Territory","ranking":{"position":59,"length":0}}],"mapUid":"kG3Rv5UyAgqu9e05ive6SIOei59","groupUid":"Personal_Best"}
+[   ScriptRuntime] [ TRAC] [04:23:47.913] [DiscordRivalryPing]  Nadeo request failed with HTTP 403: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[kG3Rv5UyAgqu9e05ive6SIOei59]=21866 ["club_Join:error-notAllowed"]
+[   ScriptRuntime] [ TRAC] [04:23:49.155] [DiscordRivalryPing]  Nadeo request failed with HTTP 403: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[kG3Rv5UyAgqu9e05ive6SIOei59]=21866 ["club_Join:error-notAllowed"]
+[   ScriptRuntime] [ TRAC] [04:23:50.372] [DiscordRivalryPing]  Nadeo request failed with HTTP 403: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[kG3Rv5UyAgqu9e05ive6SIOei59]=21866 ["club_Join:error-notAllowed"]
+[   ScriptRuntime] [ TRAC] [04:23:50.381] [DiscordRivalryPing]  Nadeo POST request exhausted retries: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[kG3Rv5UyAgqu9e05ive6SIOei59]=21866
+[   ScriptRuntime] [ TRAC] [04:23:50.381] [DiscordRivalryPing]  Club leaderboard request failed or returned an unexpected response for club 117364 map kG3Rv5UyAgqu9e05ive6SIOei59: {}
+[   ScriptRuntime] [ TRAC] [04:23:51.598] [DiscordRivalryPing]  Nadeo request failed with HTTP 403: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[kG3Rv5UyAgqu9e05ive6SIOei59]=21778 ["club_Join:error-notAllowed"]
+[   ScriptRuntime] [ TRAC] [04:23:52.934] [DiscordRivalryPing]  Nadeo request failed with HTTP 403: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[kG3Rv5UyAgqu9e05ive6SIOei59]=21778 ["club_Join:error-notAllowed"]
+[   ScriptRuntime] [ TRAC] [04:23:54.153] [DiscordRivalryPing]  Nadeo request failed with HTTP 403: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[kG3Rv5UyAgqu9e05ive6SIOei59]=21778 ["club_Join:error-notAllowed"]
+[   ScriptRuntime] [ TRAC] [04:23:54.161] [DiscordRivalryPing]  Nadeo POST request exhausted retries: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[kG3Rv5UyAgqu9e05ive6SIOei59]=21778
+[   ScriptRuntime] [ TRAC] [04:23:54.161] [DiscordRivalryPing]  Club leaderboard request failed or returned an unexpected response for club 117364 map kG3Rv5UyAgqu9e05ive6SIOei59: {}
+[   ScriptRuntime] [ TRAC] [04:23:54.161] [DiscordRivalryPing]  Club Discord Rivalry Position: 0 -> 0
+[   ScriptRuntime] [ TRAC] [04:23:55.869] [DiscordRivalryPing]  Sent webhook Discord Rivalry to Discord
+[   ScriptRuntime] [  LOG] [04:24:36.335] [SplitSpeeds]  ToFile! time: 21748, C:/users/steamuser/OpenplanetNext/PluginStorage/SplitSpeeds/kG3Rv5UyAgqu9e05ive6SIOei59.json
+[   ScriptRuntime] [ TRAC] [04:24:37.043] [DiscordRivalryPing]  New PB: 21778 -> 21748
+[   ScriptRuntime] [ TRAC] [04:24:37.535] [WarriorMedals]  new pb: 0:21.748
+[   ScriptRuntime] [ TRAC] [04:24:37.535] [WarriorMedals]  setting totals
+[   ScriptRuntime] [ TRAC] [04:24:37.545] [WarriorMedals]  setting totals done after 9ms
+[   ScriptRuntime] [ TRAC] [04:24:38.242] [DiscordRivalryPing]  {"score":21748,"zones":[{"zoneId":"301e1b69-7e13-11e8-8060-e284abfd2bc4","zoneName":"World","ranking":{"position":47466,"length":0}},{"zoneId":"301e237a-7e13-11e8-8060-e284abfd2bc4","zoneName":"Oceania","ranking":{"position":1924,"length":0}},{"zoneId":"301e2dc2-7e13-11e8-8060-e284abfd2bc4","zoneName":"Australia","ranking":{"position":1510,"length":0}},{"zoneId":"301e2e52-7e13-11e8-8060-e284abfd2bc4","zoneName":"Australian Capital Territory","ranking":{"position":48,"length":0}}],"mapUid":"kG3Rv5UyAgqu9e05ive6SIOei59","groupUid":"Personal_Best"}
+[   ScriptRuntime] [ TRAC] [04:24:40.884] [DiscordRivalryPing]  Nadeo request failed with HTTP 403: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[kG3Rv5UyAgqu9e05ive6SIOei59]=21778 ["club_Join:error-notAllowed"]
+[   ScriptRuntime] [ TRAC] [04:24:42.217] [DiscordRivalryPing]  Nadeo request failed with HTTP 403: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[kG3Rv5UyAgqu9e05ive6SIOei59]=21778 ["club_Join:error-notAllowed"]
+[   ScriptRuntime] [ TRAC] [04:24:43.434] [DiscordRivalryPing]  Nadeo request failed with HTTP 403: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[kG3Rv5UyAgqu9e05ive6SIOei59]=21778 ["club_Join:error-notAllowed"]
+[   ScriptRuntime] [ TRAC] [04:24:43.443] [DiscordRivalryPing]  Nadeo POST request exhausted retries: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[kG3Rv5UyAgqu9e05ive6SIOei59]=21778
+[   ScriptRuntime] [ TRAC] [04:24:43.443] [DiscordRivalryPing]  Club leaderboard request failed or returned an unexpected response for club 117364 map kG3Rv5UyAgqu9e05ive6SIOei59: {}
+[   ScriptRuntime] [ TRAC] [04:24:44.651] [DiscordRivalryPing]  Nadeo request failed with HTTP 403: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[kG3Rv5UyAgqu9e05ive6SIOei59]=21748 ["club_Join:error-notAllowed"]
+[   ScriptRuntime] [ TRAC] [04:24:45.870] [DiscordRivalryPing]  Nadeo request failed with HTTP 403: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[kG3Rv5UyAgqu9e05ive6SIOei59]=21748 ["club_Join:error-notAllowed"]
+[   ScriptRuntime] [ TRAC] [04:24:47.220] [DiscordRivalryPing]  Nadeo request failed with HTTP 403: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[kG3Rv5UyAgqu9e05ive6SIOei59]=21748 ["club_Join:error-notAllowed"]
+[   ScriptRuntime] [ TRAC] [04:24:47.229] [DiscordRivalryPing]  Nadeo POST request exhausted retries: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[kG3Rv5UyAgqu9e05ive6SIOei59]=21748
+[   ScriptRuntime] [ TRAC] [04:24:47.229] [DiscordRivalryPing]  Club leaderboard request failed or returned an unexpected response for club 117364 map kG3Rv5UyAgqu9e05ive6SIOei59: {}
+[   ScriptRuntime] [ TRAC] [04:24:47.229] [DiscordRivalryPing]  Club Discord Rivalry Position: 0 -> 0
+[   ScriptRuntime] [ TRAC] [04:24:48.929] [DiscordRivalryPing]  Sent webhook Discord Rivalry to Discord
+[   ScriptRuntime] [  LOG] [04:25:22.259] [GrindingStats]  Wrote finishes 6 resets 19 time 277202 respawns 7
+[   ScriptRuntime] [  LOG] [04:25:22.259] [GrindingStats]  medals [{"medal":0,"achieved":true,"achieved_time":"      42033"},{"medal":1,"achieved":true,"achieved_time":"      42033"},{"medal":2,"achieved":true,"achieved_time":"      42033"},{"medal":3,"achieved":true,"achieved_time":"      42033"},{"medal":4,"achieved":false,"achieved_time":"          0"},{"medal":5,"achieved":false,"achieved_time":"          0"}]
+[   ScriptRuntime] [  LOG] [04:25:22.259] [GrindingStats]  to C:/users/steamuser/OpenplanetNext/PluginStorage/GrindingStats/data/kG3Rv5UyAgqu9e05ive6SIOei59.json
+[   ScriptRuntime] [ TRAC] [04:26:39.942] [Copium]  new best time: 0:21.851
+[   ScriptRuntime] [  LOG] [04:28:46.346] [SplitSpeeds]  ToFile! time: 21748, C:/users/steamuser/OpenplanetNext/PluginStorage/SplitSpeeds/kG3Rv5UyAgqu9e05ive6SIOei59.json
+[   ScriptRuntime] [  LOG] [04:29:10.030] [SplitSpeeds]  ToFile! time: 21624, C:/users/steamuser/OpenplanetNext/PluginStorage/SplitSpeeds/kG3Rv5UyAgqu9e05ive6SIOei59.json
+[   ScriptRuntime] [ TRAC] [04:29:10.080] [DiscordRivalryPing]  New PB: 21748 -> 21624
+[   ScriptRuntime] [ TRAC] [04:29:11.030] [WarriorMedals]  new pb: 0:21.624
+[   ScriptRuntime] [ TRAC] [04:29:11.030] [WarriorMedals]  setting totals
+[   ScriptRuntime] [ TRAC] [04:29:11.040] [WarriorMedals]  setting totals done after 9ms
+[   ScriptRuntime] [ TRAC] [04:29:11.312] [DiscordRivalryPing]  {"score":21624,"zones":[{"zoneId":"301e1b69-7e13-11e8-8060-e284abfd2bc4","zoneName":"World","ranking":{"position":16406,"length":0}},{"zoneId":"301e237a-7e13-11e8-8060-e284abfd2bc4","zoneName":"Oceania","ranking":{"position":676,"length":0}},{"zoneId":"301e2dc2-7e13-11e8-8060-e284abfd2bc4","zoneName":"Australia","ranking":{"position":537,"length":0}},{"zoneId":"301e2e52-7e13-11e8-8060-e284abfd2bc4","zoneName":"Australian Capital Territory","ranking":{"position":24,"length":0}}],"mapUid":"kG3Rv5UyAgqu9e05ive6SIOei59","groupUid":"Personal_Best"}
+[   ScriptRuntime] [ TRAC] [04:29:14.197] [DiscordRivalryPing]  Nadeo request failed with HTTP 403: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[kG3Rv5UyAgqu9e05ive6SIOei59]=21748 ["club_Join:error-notAllowed"]
+[   ScriptRuntime] [ TRAC] [04:29:15.530] [DiscordRivalryPing]  Nadeo request failed with HTTP 403: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[kG3Rv5UyAgqu9e05ive6SIOei59]=21748 ["club_Join:error-notAllowed"]
+[   ScriptRuntime] [ TRAC] [04:29:16.865] [DiscordRivalryPing]  Nadeo request failed with HTTP 403: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[kG3Rv5UyAgqu9e05ive6SIOei59]=21748 ["club_Join:error-notAllowed"]
+[   ScriptRuntime] [ TRAC] [04:29:16.873] [DiscordRivalryPing]  Nadeo POST request exhausted retries: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[kG3Rv5UyAgqu9e05ive6SIOei59]=21748
+[   ScriptRuntime] [ TRAC] [04:29:16.873] [DiscordRivalryPing]  Club leaderboard request failed or returned an unexpected response for club 117364 map kG3Rv5UyAgqu9e05ive6SIOei59: {}
+[   ScriptRuntime] [ TRAC] [04:29:18.249] [DiscordRivalryPing]  Nadeo request failed with HTTP 403: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[kG3Rv5UyAgqu9e05ive6SIOei59]=21624 ["club_Join:error-notAllowed"]
+[   ScriptRuntime] [ TRAC] [04:29:19.476] [DiscordRivalryPing]  Nadeo request failed with HTTP 403: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[kG3Rv5UyAgqu9e05ive6SIOei59]=21624 ["club_Join:error-notAllowed"]
+[   ScriptRuntime] [ TRAC] [04:29:20.810] [DiscordRivalryPing]  Nadeo request failed with HTTP 403: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[kG3Rv5UyAgqu9e05ive6SIOei59]=21624 ["club_Join:error-notAllowed"]
+[   ScriptRuntime] [ TRAC] [04:29:20.818] [DiscordRivalryPing]  Nadeo POST request exhausted retries: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[kG3Rv5UyAgqu9e05ive6SIOei59]=21624
+[   ScriptRuntime] [ TRAC] [04:29:20.818] [DiscordRivalryPing]  Club leaderboard request failed or returned an unexpected response for club 117364 map kG3Rv5UyAgqu9e05ive6SIOei59: {}
+[   ScriptRuntime] [ TRAC] [04:29:20.818] [DiscordRivalryPing]  Club Discord Rivalry Position: 0 -> 0
+[   ScriptRuntime] [ TRAC] [04:29:22.560] [DiscordRivalryPing]  Sent webhook Discord Rivalry to Discord
+[   ScriptRuntime] [  LOG] [04:29:45.396] [GrindingStats]  Saving data & stopping coroutines for map "kG3Rv5UyAgqu9e05ive6SIOei59"
+[   ScriptRuntime] [  LOG] [04:29:45.397] [GrindingStats]  Wrote finishes 12 resets 31 time 490863 respawns 11
+[   ScriptRuntime] [  LOG] [04:29:45.397] [GrindingStats]  medals [{"medal":0,"achieved":true,"achieved_time":"      42033"},{"medal":1,"achieved":true,"achieved_time":"      42033"},{"medal":2,"achieved":true,"achieved_time":"      42033"},{"medal":3,"achieved":true,"achieved_time":"      42033"},{"medal":4,"achieved":true,"achieved_time":"     487957"},{"medal":5,"achieved":false,"achieved_time":"          0"}]
+[   ScriptRuntime] [  LOG] [04:29:45.397] [GrindingStats]  to C:/users/steamuser/OpenplanetNext/PluginStorage/GrindingStats/data/kG3Rv5UyAgqu9e05ive6SIOei59.json
+[   ScriptRuntime] [ TRAC] [04:29:45.419] [MLHook]  MLHook preparing 2 outbound messages to ML
+[   ScriptRuntime] [  LOG] [04:29:46.937] [GrindingStats]  Loading data & starting coroutines for map "kFAkAeGS10_LZqazKRtwTClKAWa"
+[   ScriptRuntime] [  LOG] [04:29:46.938] [GrindingStats]  Read finishes 10 resets 13 time 338593 respawns 12
+[   ScriptRuntime] [  LOG] [04:29:46.938] [GrindingStats]  medals [{"medal":0,"achieved":true,"achieved_time":"      88664"},{"medal":1,"achieved":true,"achieved_time":"      88664"},{"medal":2,"achieved":true,"achieved_time":"     159412"},{"medal":3,"achieved":true,"achieved_time":"     159412"},{"medal":4,"achieved":false,"achieved_time":"          0"},{"medal":5,"achieved":false,"achieved_time":"          0"}]
+[   ScriptRuntime] [  LOG] [04:29:46.938] [GrindingStats]  from C:/users/steamuser/OpenplanetNext/PluginStorage/GrindingStats/data/kFAkAeGS10_LZqazKRtwTClKAWa.json
+[   ScriptRuntime] [ TRAC] [04:29:46.946] [MLHook]  MLHook preparing 2 outbound messages to ML
+[   ScriptRuntime] [ TRAC] [04:29:46.946] [DiscordRivalryPing]  Nadeo request failed with HTTP 403: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[kFAkAeGS10_LZqazKRtwTClKAWa]=20984 ["club_Join:error-notAllowed"]
+[   ScriptRuntime] [  LOG] [04:29:47.084] [UltimateMedalsExtended]  Wrote finishes 10 resets 14 time 338593 respawns 12
+[   ScriptRuntime] [  LOG] [04:29:47.085] [UltimateMedalsExtended]  medals [{"medal":0,"achieved":true,"achieved_time":"      88664"},{"medal":1,"achieved":true,"achieved_time":"      88664"},{"medal":2,"achieved":true,"achieved_time":"     159412"},{"medal":3,"achieved":true,"achieved_time":"     159412"},{"medal":4,"achieved":false,"achieved_time":"          0"},{"medal":5,"achieved":false,"achieved_time":"          0"}]
+[   ScriptRuntime] [  LOG] [04:29:47.085] [UltimateMedalsExtended]  to C:/users/steamuser/OpenplanetNext/PluginStorage/GrindingStats/data/kFAkAeGS10_LZqazKRtwTClKAWa.json
+[   ScriptRuntime] [ TRAC] [04:29:48.163] [DiscordRivalryPing]  Nadeo request failed with HTTP 403: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[kFAkAeGS10_LZqazKRtwTClKAWa]=20984 ["club_Join:error-notAllowed"]
+[   ScriptRuntime] [  LOG] [04:29:48.382] [SplitSpeeds]  V2: Loaded splits from file, online: true, time: 20993, cp count: 5
+[   ScriptRuntime] [  LOG] [04:29:48.382] [SplitSpeeds]  Map switched to kFAkAeGS10_LZqazKRtwTClKAWa, pb = 20993
+[   ScriptRuntime] [ TRAC] [04:29:49.382] [DiscordRivalryPing]  Nadeo request failed with HTTP 403: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[kFAkAeGS10_LZqazKRtwTClKAWa]=20984 ["club_Join:error-notAllowed"]
+[   ScriptRuntime] [ TRAC] [04:29:49.390] [DiscordRivalryPing]  Nadeo POST request exhausted retries: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[kFAkAeGS10_LZqazKRtwTClKAWa]=20984
+[   ScriptRuntime] [ TRAC] [04:29:49.390] [DiscordRivalryPing]  Club leaderboard request failed or returned an unexpected response for club 117364 map kFAkAeGS10_LZqazKRtwTClKAWa: {}
+[   ScriptRuntime] [ TRAC] [04:31:39.514] [Copium]  new best time: 0:20.162
+[   ScriptRuntime] [ TRAC] [04:33:46.265] [Copium]  new best time: 0:19.751
+[   ScriptRuntime] [  LOG] [04:34:47.145] [GrindingStats]  Wrote finishes 15 resets 27 time 595191 respawns 31
+[   ScriptRuntime] [  LOG] [04:34:47.145] [GrindingStats]  medals [{"medal":0,"achieved":true,"achieved_time":"      88664"},{"medal":1,"achieved":true,"achieved_time":"      88664"},{"medal":2,"achieved":true,"achieved_time":"     159412"},{"medal":3,"achieved":true,"achieved_time":"     159412"},{"medal":4,"achieved":false,"achieved_time":"          0"},{"medal":5,"achieved":false,"achieved_time":"          0"}]
+[   ScriptRuntime] [  LOG] [04:34:47.145] [GrindingStats]  to C:/users/steamuser/OpenplanetNext/PluginStorage/GrindingStats/data/kFAkAeGS10_LZqazKRtwTClKAWa.json
+[   ScriptRuntime] [  LOG] [04:35:39.480] [SplitSpeeds]  ToFile! time: 20512, C:/users/steamuser/OpenplanetNext/PluginStorage/SplitSpeeds/kFAkAeGS10_LZqazKRtwTClKAWa.json
+[   ScriptRuntime] [ TRAC] [04:35:39.922] [DiscordRivalryPing]  New PB: 20984 -> 20512
+[   ScriptRuntime] [ TRAC] [04:35:40.541] [WarriorMedals]  new pb: 0:20.512
+[   ScriptRuntime] [ TRAC] [04:35:40.541] [WarriorMedals]  setting totals
+[   ScriptRuntime] [ TRAC] [04:35:40.551] [WarriorMedals]  setting totals done after 9ms
+[   ScriptRuntime] [ TRAC] [04:35:41.130] [DiscordRivalryPing]  {"score":20512,"zones":[{"zoneId":"301e1b69-7e13-11e8-8060-e284abfd2bc4","zoneName":"World","ranking":{"position":41023,"length":0}},{"zoneId":"301e237a-7e13-11e8-8060-e284abfd2bc4","zoneName":"Oceania","ranking":{"position":1752,"length":0}},{"zoneId":"301e2dc2-7e13-11e8-8060-e284abfd2bc4","zoneName":"Australia","ranking":{"position":1358,"length":0}},{"zoneId":"301e2e52-7e13-11e8-8060-e284abfd2bc4","zoneName":"Australian Capital Territory","ranking":{"position":47,"length":0}}],"mapUid":"kFAkAeGS10_LZqazKRtwTClKAWa","groupUid":"Personal_Best"}
+[   ScriptRuntime] [ TRAC] [04:35:43.780] [DiscordRivalryPing]  Nadeo request failed with HTTP 403: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[kFAkAeGS10_LZqazKRtwTClKAWa]=20984 ["club_Join:error-notAllowed"]
+[   ScriptRuntime] [ TRAC] [04:35:45.114] [DiscordRivalryPing]  Nadeo request failed with HTTP 403: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[kFAkAeGS10_LZqazKRtwTClKAWa]=20984 ["club_Join:error-notAllowed"]
+[   ScriptRuntime] [ TRAC] [04:35:46.439] [DiscordRivalryPing]  Nadeo request failed with HTTP 403: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[kFAkAeGS10_LZqazKRtwTClKAWa]=20984 ["club_Join:error-notAllowed"]
+[   ScriptRuntime] [ TRAC] [04:35:46.448] [DiscordRivalryPing]  Nadeo POST request exhausted retries: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[kFAkAeGS10_LZqazKRtwTClKAWa]=20984
+[   ScriptRuntime] [ TRAC] [04:35:46.448] [DiscordRivalryPing]  Club leaderboard request failed or returned an unexpected response for club 117364 map kFAkAeGS10_LZqazKRtwTClKAWa: {}
+[   ScriptRuntime] [ TRAC] [04:35:47.781] [DiscordRivalryPing]  Nadeo request failed with HTTP 403: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[kFAkAeGS10_LZqazKRtwTClKAWa]=20512 ["club_Join:error-notAllowed"]
+[   ScriptRuntime] [ TRAC] [04:35:49.114] [DiscordRivalryPing]  Nadeo request failed with HTTP 403: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[kFAkAeGS10_LZqazKRtwTClKAWa]=20512 ["club_Join:error-notAllowed"]
+[   ScriptRuntime] [ TRAC] [04:35:50.456] [DiscordRivalryPing]  Nadeo request failed with HTTP 403: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[kFAkAeGS10_LZqazKRtwTClKAWa]=20512 ["club_Join:error-notAllowed"]
+[   ScriptRuntime] [ TRAC] [04:35:50.464] [DiscordRivalryPing]  Nadeo POST request exhausted retries: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[kFAkAeGS10_LZqazKRtwTClKAWa]=20512
+[   ScriptRuntime] [ TRAC] [04:35:50.464] [DiscordRivalryPing]  Club leaderboard request failed or returned an unexpected response for club 117364 map kFAkAeGS10_LZqazKRtwTClKAWa: {}
+[   ScriptRuntime] [ TRAC] [04:35:50.464] [DiscordRivalryPing]  Club Discord Rivalry Position: 0 -> 0
+[   ScriptRuntime] [ TRAC] [04:35:53.390] [DiscordRivalryPing]  Sent webhook Discord Rivalry to Discord
+[   ScriptRuntime] [  LOG] [04:36:02.322] [SplitSpeeds]  ToFile! time: 20362, C:/users/steamuser/OpenplanetNext/PluginStorage/SplitSpeeds/kFAkAeGS10_LZqazKRtwTClKAWa.json
+[   ScriptRuntime] [ TRAC] [04:36:02.439] [DiscordRivalryPing]  New PB: 20512 -> 20362
+[   ScriptRuntime] [ TRAC] [04:36:03.673] [DiscordRivalryPing]  {"score":20362,"zones":[{"zoneId":"301e1b69-7e13-11e8-8060-e284abfd2bc4","zoneName":"World","ranking":{"position":34015,"length":0}},{"zoneId":"301e237a-7e13-11e8-8060-e284abfd2bc4","zoneName":"Oceania","ranking":{"position":1457,"length":0}},{"zoneId":"301e2dc2-7e13-11e8-8060-e284abfd2bc4","zoneName":"Australia","ranking":{"position":1128,"length":0}},{"zoneId":"301e2e52-7e13-11e8-8060-e284abfd2bc4","zoneName":"Australian Capital Territory","ranking":{"position":40,"length":0}}],"mapUid":"kFAkAeGS10_LZqazKRtwTClKAWa","groupUid":"Personal_Best"}
+[   ScriptRuntime] [ TRAC] [04:36:03.764] [WarriorMedals]  new pb: 0:20.362
+[   ScriptRuntime] [ TRAC] [04:36:03.764] [WarriorMedals]  setting totals
+[   ScriptRuntime] [ TRAC] [04:36:03.774] [WarriorMedals]  setting totals done after 9ms
+[   ScriptRuntime] [ TRAC] [04:36:06.448] [DiscordRivalryPing]  Nadeo request failed with HTTP 403: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[kFAkAeGS10_LZqazKRtwTClKAWa]=20512 ["club_Join:error-notAllowed"]
+[   ScriptRuntime] [ TRAC] [04:36:07.661] [DiscordRivalryPing]  Nadeo request failed with HTTP 403: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[kFAkAeGS10_LZqazKRtwTClKAWa]=20512 ["club_Join:error-notAllowed"]
+[   ScriptRuntime] [ TRAC] [04:36:08.978] [DiscordRivalryPing]  Nadeo request failed with HTTP 403: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[kFAkAeGS10_LZqazKRtwTClKAWa]=20512 ["club_Join:error-notAllowed"]
+[   ScriptRuntime] [ TRAC] [04:36:08.987] [DiscordRivalryPing]  Nadeo POST request exhausted retries: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[kFAkAeGS10_LZqazKRtwTClKAWa]=20512
+[   ScriptRuntime] [ TRAC] [04:36:08.987] [DiscordRivalryPing]  Club leaderboard request failed or returned an unexpected response for club 117364 map kFAkAeGS10_LZqazKRtwTClKAWa: {}
+[   ScriptRuntime] [ TRAC] [04:36:10.228] [DiscordRivalryPing]  Nadeo request failed with HTTP 403: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[kFAkAeGS10_LZqazKRtwTClKAWa]=20362 ["club_Join:error-notAllowed"]
+[   ScriptRuntime] [ TRAC] [04:36:11.445] [DiscordRivalryPing]  Nadeo request failed with HTTP 403: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[kFAkAeGS10_LZqazKRtwTClKAWa]=20362 ["club_Join:error-notAllowed"]
+[   ScriptRuntime] [ TRAC] [04:36:12.770] [DiscordRivalryPing]  Nadeo request failed with HTTP 403: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[kFAkAeGS10_LZqazKRtwTClKAWa]=20362 ["club_Join:error-notAllowed"]
+[   ScriptRuntime] [ TRAC] [04:36:12.778] [DiscordRivalryPing]  Nadeo POST request exhausted retries: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[kFAkAeGS10_LZqazKRtwTClKAWa]=20362
+[   ScriptRuntime] [ TRAC] [04:36:12.778] [DiscordRivalryPing]  Club leaderboard request failed or returned an unexpected response for club 117364 map kFAkAeGS10_LZqazKRtwTClKAWa: {}
+[   ScriptRuntime] [ TRAC] [04:36:12.778] [DiscordRivalryPing]  Club Discord Rivalry Position: 0 -> 0
+[   ScriptRuntime] [ TRAC] [04:36:14.612] [DiscordRivalryPing]  Sent webhook Discord Rivalry to Discord
+[   ScriptRuntime] [ TRAC] [04:36:46.470] [MLFeedRaceData]  MLFeedKOs: GM change from: TM_Campaign_Local to 
+[   ScriptRuntime] [  LOG] [04:36:46.471] [GrindingStats]  Saving data & stopping coroutines for map "kFAkAeGS10_LZqazKRtwTClKAWa"
+[   ScriptRuntime] [  LOG] [04:36:46.471] [GrindingStats]  Wrote finishes 17 resets 32 time 694755 respawns 32
+[   ScriptRuntime] [  LOG] [04:36:46.471] [GrindingStats]  medals [{"medal":0,"achieved":true,"achieved_time":"      88664"},{"medal":1,"achieved":true,"achieved_time":"      88664"},{"medal":2,"achieved":true,"achieved_time":"     159412"},{"medal":3,"achieved":true,"achieved_time":"     159412"},{"medal":4,"achieved":false,"achieved_time":"          0"},{"medal":5,"achieved":false,"achieved_time":"          0"}]
+[   ScriptRuntime] [  LOG] [04:36:46.471] [GrindingStats]  to C:/users/steamuser/OpenplanetNext/PluginStorage/GrindingStats/data/kFAkAeGS10_LZqazKRtwTClKAWa.json
+[   ScriptRuntime] [ TRAC] [04:36:47.956] [MLFeedRaceData]  MLFeedKOs: GM change from:  to TM_Campaign_Local
+[   ScriptRuntime] [  LOG] [04:36:49.538] [GrindingStats]  Loading data & starting coroutines for map "ypPmohQofd72MyTsIsijKfrJH98"
+[   ScriptRuntime] [  LOG] [04:36:49.538] [GrindingStats]  Read finishes 14 resets 31 time 617118 respawns 33
+[   ScriptRuntime] [  LOG] [04:36:49.538] [GrindingStats]  medals [{"medal":0,"achieved":true,"achieved_time":"      98071"},{"medal":1,"achieved":true,"achieved_time":"      98071"},{"medal":2,"achieved":true,"achieved_time":"      98071"},{"medal":3,"achieved":true,"achieved_time":"      98071"},{"medal":4,"achieved":true,"achieved_time":"     491157"},{"medal":5,"achieved":false,"achieved_time":"          0"}]
+[   ScriptRuntime] [  LOG] [04:36:49.538] [GrindingStats]  from C:/users/steamuser/OpenplanetNext/PluginStorage/GrindingStats/data/ypPmohQofd72MyTsIsijKfrJH98.json
+[   ScriptRuntime] [  LOG] [04:36:50.292] [Gear-Change-Indicator]  Wrote finishes 14 resets 31 time 617118 respawns 33
+[   ScriptRuntime] [  LOG] [04:36:50.292] [Gear-Change-Indicator]  medals [{"medal":0,"achieved":true,"achieved_time":"      98071"},{"medal":1,"achieved":true,"achieved_time":"      98071"},{"medal":2,"achieved":true,"achieved_time":"      98071"},{"medal":3,"achieved":true,"achieved_time":"      98071"},{"medal":4,"achieved":true,"achieved_time":"     491157"},{"medal":5,"achieved":false,"achieved_time":"          0"}]
+[   ScriptRuntime] [  LOG] [04:36:50.292] [Gear-Change-Indicator]  to C:/users/steamuser/OpenplanetNext/PluginStorage/GrindingStats/data/ypPmohQofd72MyTsIsijKfrJH98.json
+[   ScriptRuntime] [ TRAC] [04:36:50.488] [MLHook]  MLHook preparing 8 outbound messages to ML
+[   ScriptRuntime] [ TRAC] [04:36:51.339] [DiscordRivalryPing]  Nadeo request failed with HTTP 403: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[ypPmohQofd72MyTsIsijKfrJH98]=20575 ["club_Join:error-notAllowed"]
+[   ScriptRuntime] [  LOG] [04:36:51.524] [SplitSpeeds]  V2: Loaded splits from file, online: false, time: 20575, cp count: 4
+[   ScriptRuntime] [  LOG] [04:36:51.524] [SplitSpeeds]  Map switched to ypPmohQofd72MyTsIsijKfrJH98, pb = 20575
+[   ScriptRuntime] [ TRAC] [04:36:52.671] [DiscordRivalryPing]  Nadeo request failed with HTTP 403: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[ypPmohQofd72MyTsIsijKfrJH98]=20575 ["club_Join:error-notAllowed"]
+[   ScriptRuntime] [ TRAC] [04:36:53.879] [DiscordRivalryPing]  Nadeo request failed with HTTP 403: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[ypPmohQofd72MyTsIsijKfrJH98]=20575 ["club_Join:error-notAllowed"]
+[   ScriptRuntime] [ TRAC] [04:36:53.888] [DiscordRivalryPing]  Nadeo POST request exhausted retries: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[ypPmohQofd72MyTsIsijKfrJH98]=20575
+[   ScriptRuntime] [ TRAC] [04:36:53.888] [DiscordRivalryPing]  Club leaderboard request failed or returned an unexpected response for club 117364 map ypPmohQofd72MyTsIsijKfrJH98: {}
+[   ScriptRuntime] [ TRAC] [04:36:58.783] [MLFeedRaceData]  MLFeedKOs: GM change from: TM_Campaign_Local to 
+[   ScriptRuntime] [  LOG] [04:36:58.783] [GrindingStats]  Saving data & stopping coroutines for map "ypPmohQofd72MyTsIsijKfrJH98"
+[   ScriptRuntime] [  LOG] [04:36:58.783] [GrindingStats]  Wrote finishes 14 resets 32 time 621043 respawns 33
+[   ScriptRuntime] [  LOG] [04:36:58.783] [GrindingStats]  medals [{"medal":0,"achieved":true,"achieved_time":"      98071"},{"medal":1,"achieved":true,"achieved_time":"      98071"},{"medal":2,"achieved":true,"achieved_time":"      98071"},{"medal":3,"achieved":true,"achieved_time":"      98071"},{"medal":4,"achieved":true,"achieved_time":"     491157"},{"medal":5,"achieved":false,"achieved_time":"          0"}]
+[   ScriptRuntime] [  LOG] [04:36:58.783] [GrindingStats]  to C:/users/steamuser/OpenplanetNext/PluginStorage/GrindingStats/data/ypPmohQofd72MyTsIsijKfrJH98.json
+[   ScriptRuntime] [ TRAC] [04:37:14.689] [MLFeedRaceData]  MLFeedKOs: GM change from:  to TM_Campaign_Local
+[   ScriptRuntime] [  LOG] [04:37:16.032] [GrindingStats]  Loading data & starting coroutines for map "kFAkAeGS10_LZqazKRtwTClKAWa"
+[   ScriptRuntime] [  LOG] [04:37:16.032] [GrindingStats]  Read finishes 17 resets 32 time 694755 respawns 32
+[   ScriptRuntime] [  LOG] [04:37:16.033] [GrindingStats]  medals [{"medal":0,"achieved":true,"achieved_time":"      88664"},{"medal":1,"achieved":true,"achieved_time":"      88664"},{"medal":2,"achieved":true,"achieved_time":"     159412"},{"medal":3,"achieved":true,"achieved_time":"     159412"},{"medal":4,"achieved":false,"achieved_time":"          0"},{"medal":5,"achieved":false,"achieved_time":"          0"}]
+[   ScriptRuntime] [  LOG] [04:37:16.033] [GrindingStats]  from C:/users/steamuser/OpenplanetNext/PluginStorage/GrindingStats/data/kFAkAeGS10_LZqazKRtwTClKAWa.json
+[   ScriptRuntime] [  LOG] [04:37:16.793] [UnintrusiveCheckpointTimer]  Wrote finishes 17 resets 32 time 694755 respawns 32
+[   ScriptRuntime] [  LOG] [04:37:16.793] [UnintrusiveCheckpointTimer]  medals [{"medal":0,"achieved":true,"achieved_time":"      88664"},{"medal":1,"achieved":true,"achieved_time":"      88664"},{"medal":2,"achieved":true,"achieved_time":"     159412"},{"medal":3,"achieved":true,"achieved_time":"     159412"},{"medal":4,"achieved":false,"achieved_time":"          0"},{"medal":5,"achieved":false,"achieved_time":"          0"}]
+[   ScriptRuntime] [  LOG] [04:37:16.793] [UnintrusiveCheckpointTimer]  to C:/users/steamuser/OpenplanetNext/PluginStorage/GrindingStats/data/kFAkAeGS10_LZqazKRtwTClKAWa.json
+[   ScriptRuntime] [ TRAC] [04:37:16.975] [MLHook]  MLHook preparing 8 outbound messages to ML
+[   ScriptRuntime] [  LOG] [04:37:17.869] [SplitSpeeds]  V2: Loaded splits from file, online: false, time: 20362, cp count: 5
+[   ScriptRuntime] [  LOG] [04:37:17.869] [SplitSpeeds]  Map switched to kFAkAeGS10_LZqazKRtwTClKAWa, pb = 20362
+[   ScriptRuntime] [ TRAC] [04:37:18.144] [DiscordRivalryPing]  Nadeo request failed with HTTP 403: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[kFAkAeGS10_LZqazKRtwTClKAWa]=20362 ["club_Join:error-notAllowed"]
+[   ScriptRuntime] [ TRAC] [04:37:19.361] [DiscordRivalryPing]  Nadeo request failed with HTTP 403: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[kFAkAeGS10_LZqazKRtwTClKAWa]=20362 ["club_Join:error-notAllowed"]
+[   ScriptRuntime] [ TRAC] [04:37:20.694] [DiscordRivalryPing]  Nadeo request failed with HTTP 403: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[kFAkAeGS10_LZqazKRtwTClKAWa]=20362 ["club_Join:error-notAllowed"]
+[   ScriptRuntime] [ TRAC] [04:37:20.703] [DiscordRivalryPing]  Nadeo POST request exhausted retries: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[kFAkAeGS10_LZqazKRtwTClKAWa]=20362
+[   ScriptRuntime] [ TRAC] [04:37:20.703] [DiscordRivalryPing]  Club leaderboard request failed or returned an unexpected response for club 117364 map kFAkAeGS10_LZqazKRtwTClKAWa: {}
+[   ScriptRuntime] [  LOG] [04:37:56.219] [SplitSpeeds]  ToFile! time: 20165, C:/users/steamuser/OpenplanetNext/PluginStorage/SplitSpeeds/kFAkAeGS10_LZqazKRtwTClKAWa.json
+[   ScriptRuntime] [ TRAC] [04:37:56.761] [WarriorMedals]  new pb: 0:20.165
+[   ScriptRuntime] [ TRAC] [04:37:56.761] [WarriorMedals]  setting totals
+[   ScriptRuntime] [ TRAC] [04:37:56.771] [WarriorMedals]  setting totals done after 9ms
+[   ScriptRuntime] [ TRAC] [04:37:56.826] [DiscordRivalryPing]  New PB: 20362 -> 20165
+[   ScriptRuntime] [ TRAC] [04:37:58.035] [DiscordRivalryPing]  {"score":20165,"zones":[{"zoneId":"301e1b69-7e13-11e8-8060-e284abfd2bc4","zoneName":"World","ranking":{"position":26029,"length":0}},{"zoneId":"301e237a-7e13-11e8-8060-e284abfd2bc4","zoneName":"Oceania","ranking":{"position":1117,"length":0}},{"zoneId":"301e2dc2-7e13-11e8-8060-e284abfd2bc4","zoneName":"Australia","ranking":{"position":862,"length":0}},{"zoneId":"301e2e52-7e13-11e8-8060-e284abfd2bc4","zoneName":"Australian Capital Territory","ranking":{"position":31,"length":0}}],"mapUid":"kFAkAeGS10_LZqazKRtwTClKAWa","groupUid":"Personal_Best"}
+[   ScriptRuntime] [ TRAC] [04:38:00.802] [DiscordRivalryPing]  Nadeo request failed with HTTP 403: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[kFAkAeGS10_LZqazKRtwTClKAWa]=20362 ["club_Join:error-notAllowed"]
+[   ScriptRuntime] [ TRAC] [04:38:02.135] [DiscordRivalryPing]  Nadeo request failed with HTTP 403: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[kFAkAeGS10_LZqazKRtwTClKAWa]=20362 ["club_Join:error-notAllowed"]
+[   ScriptRuntime] [ TRAC] [04:38:03.486] [DiscordRivalryPing]  Nadeo request failed with HTTP 403: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[kFAkAeGS10_LZqazKRtwTClKAWa]=20362 ["club_Join:error-notAllowed"]
+[   ScriptRuntime] [ TRAC] [04:38:03.494] [DiscordRivalryPing]  Nadeo POST request exhausted retries: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[kFAkAeGS10_LZqazKRtwTClKAWa]=20362
+[   ScriptRuntime] [ TRAC] [04:38:03.494] [DiscordRivalryPing]  Club leaderboard request failed or returned an unexpected response for club 117364 map kFAkAeGS10_LZqazKRtwTClKAWa: {}
+[   ScriptRuntime] [ TRAC] [04:38:04.702] [DiscordRivalryPing]  Nadeo request failed with HTTP 403: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[kFAkAeGS10_LZqazKRtwTClKAWa]=20165 ["club_Join:error-notAllowed"]
+[   ScriptRuntime] [ TRAC] [04:38:05.936] [DiscordRivalryPing]  Nadeo request failed with HTTP 403: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[kFAkAeGS10_LZqazKRtwTClKAWa]=20165 ["club_Join:error-notAllowed"]
+[   ScriptRuntime] [ TRAC] [04:38:07.152] [DiscordRivalryPing]  Nadeo request failed with HTTP 403: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[kFAkAeGS10_LZqazKRtwTClKAWa]=20165 ["club_Join:error-notAllowed"]
+[   ScriptRuntime] [ TRAC] [04:38:07.161] [DiscordRivalryPing]  Nadeo POST request exhausted retries: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[kFAkAeGS10_LZqazKRtwTClKAWa]=20165
+[   ScriptRuntime] [ TRAC] [04:38:07.161] [DiscordRivalryPing]  Club leaderboard request failed or returned an unexpected response for club 117364 map kFAkAeGS10_LZqazKRtwTClKAWa: {}
+[   ScriptRuntime] [ TRAC] [04:38:07.161] [DiscordRivalryPing]  Club Discord Rivalry Position: 0 -> 0
+[   ScriptRuntime] [ TRAC] [04:38:08.936] [DiscordRivalryPing]  Sent webhook Discord Rivalry to Discord
+[   ScriptRuntime] [  LOG] [04:40:17.258] [SplitSpeeds]  ToFile! time: 20002, C:/users/steamuser/OpenplanetNext/PluginStorage/SplitSpeeds/kFAkAeGS10_LZqazKRtwTClKAWa.json
+[   ScriptRuntime] [ TRAC] [04:40:17.384] [DiscordRivalryPing]  New PB: 20165 -> 20002
+[   ScriptRuntime] [ TRAC] [04:40:18.084] [WarriorMedals]  new pb: 0:20.002
+[   ScriptRuntime] [ TRAC] [04:40:18.084] [WarriorMedals]  setting totals
+[   ScriptRuntime] [ TRAC] [04:40:18.093] [WarriorMedals]  setting totals done after 10ms
+[   ScriptRuntime] [ TRAC] [04:40:18.591] [DiscordRivalryPing]  {"score":20002,"zones":[{"zoneId":"301e1b69-7e13-11e8-8060-e284abfd2bc4","zoneName":"World","ranking":{"position":20501,"length":0}},{"zoneId":"301e237a-7e13-11e8-8060-e284abfd2bc4","zoneName":"Oceania","ranking":{"position":865,"length":0}},{"zoneId":"301e2dc2-7e13-11e8-8060-e284abfd2bc4","zoneName":"Australia","ranking":{"position":669,"length":0}},{"zoneId":"301e2e52-7e13-11e8-8060-e284abfd2bc4","zoneName":"Australian Capital Territory","ranking":{"position":25,"length":0}}],"mapUid":"kFAkAeGS10_LZqazKRtwTClKAWa","groupUid":"Personal_Best"}
+[   ScriptRuntime] [ TRAC] [04:40:21.357] [DiscordRivalryPing]  Nadeo request failed with HTTP 403: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[kFAkAeGS10_LZqazKRtwTClKAWa]=20165 ["club_Join:error-notAllowed"]
+[   ScriptRuntime] [ TRAC] [04:40:22.699] [DiscordRivalryPing]  Nadeo request failed with HTTP 403: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[kFAkAeGS10_LZqazKRtwTClKAWa]=20165 ["club_Join:error-notAllowed"]
+[   ScriptRuntime] [ TRAC] [04:40:24.032] [DiscordRivalryPing]  Nadeo request failed with HTTP 403: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[kFAkAeGS10_LZqazKRtwTClKAWa]=20165 ["club_Join:error-notAllowed"]
+[   ScriptRuntime] [ TRAC] [04:40:24.041] [DiscordRivalryPing]  Nadeo POST request exhausted retries: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[kFAkAeGS10_LZqazKRtwTClKAWa]=20165
+[   ScriptRuntime] [ TRAC] [04:40:24.041] [DiscordRivalryPing]  Club leaderboard request failed or returned an unexpected response for club 117364 map kFAkAeGS10_LZqazKRtwTClKAWa: {}
+[   ScriptRuntime] [ TRAC] [04:40:25.383] [DiscordRivalryPing]  Nadeo request failed with HTTP 403: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[kFAkAeGS10_LZqazKRtwTClKAWa]=20002 ["club_Join:error-notAllowed"]
+[   ScriptRuntime] [ TRAC] [04:40:26.699] [DiscordRivalryPing]  Nadeo request failed with HTTP 403: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[kFAkAeGS10_LZqazKRtwTClKAWa]=20002 ["club_Join:error-notAllowed"]
+[     WebServices] [  LOG] [04:40:27.885]  NadeoServices account ID: a694d39f-86c2-4429-87bb-f8d505efa3b6
+[   ScriptRuntime] [ TRAC] [04:40:28.024] [DiscordRivalryPing]  Nadeo request failed with HTTP 403: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[kFAkAeGS10_LZqazKRtwTClKAWa]=20002 ["club_Join:error-notAllowed"]
+[   ScriptRuntime] [ TRAC] [04:40:28.033] [DiscordRivalryPing]  Nadeo POST request exhausted retries: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[kFAkAeGS10_LZqazKRtwTClKAWa]=20002
+[   ScriptRuntime] [ TRAC] [04:40:28.033] [DiscordRivalryPing]  Club leaderboard request failed or returned an unexpected response for club 117364 map kFAkAeGS10_LZqazKRtwTClKAWa: {}
+[   ScriptRuntime] [ TRAC] [04:40:28.033] [DiscordRivalryPing]  Club Discord Rivalry Position: 0 -> 0
+[   ScriptRuntime] [ TRAC] [04:40:29.650] [DiscordRivalryPing]  Sent webhook Discord Rivalry to Discord
+[   ScriptRuntime] [ TRAC] [04:40:32.791] [PluginManager]  Checking for plugin updates..
+[   ScriptRuntime] [ TRAC] [04:40:34.668] [PluginManager]  No plugin updates found!
+[   ScriptRuntime] [  LOG] [04:42:16.432] [GrindingStats]  Wrote finishes 19 resets 51 time 956160 respawns 39
+[   ScriptRuntime] [  LOG] [04:42:16.432] [GrindingStats]  medals [{"medal":0,"achieved":true,"achieved_time":"      88664"},{"medal":1,"achieved":true,"achieved_time":"      88664"},{"medal":2,"achieved":true,"achieved_time":"     159412"},{"medal":3,"achieved":true,"achieved_time":"     159412"},{"medal":4,"achieved":false,"achieved_time":"          0"},{"medal":5,"achieved":false,"achieved_time":"          0"}]
+[   ScriptRuntime] [  LOG] [04:42:16.432] [GrindingStats]  to C:/users/steamuser/OpenplanetNext/PluginStorage/GrindingStats/data/kFAkAeGS10_LZqazKRtwTClKAWa.json
+[   ScriptRuntime] [  LOG] [04:44:08.858] [SplitSpeeds]  ToFile! time: 19972, C:/users/steamuser/OpenplanetNext/PluginStorage/SplitSpeeds/kFAkAeGS10_LZqazKRtwTClKAWa.json
+[   ScriptRuntime] [ TRAC] [04:44:09.561] [DiscordRivalryPing]  New PB: 20002 -> 19972
+[   ScriptRuntime] [ TRAC] [04:44:10.278] [WarriorMedals]  new pb: 0:19.972
+[   ScriptRuntime] [ TRAC] [04:44:10.278] [WarriorMedals]  setting totals
+[   ScriptRuntime] [ TRAC] [04:44:10.288] [WarriorMedals]  setting totals done after 10ms
+[   ScriptRuntime] [ TRAC] [04:44:10.776] [DiscordRivalryPing]  {"score":19972,"zones":[{"zoneId":"301e1b69-7e13-11e8-8060-e284abfd2bc4","zoneName":"World","ranking":{"position":19453,"length":0}},{"zoneId":"301e237a-7e13-11e8-8060-e284abfd2bc4","zoneName":"Oceania","ranking":{"position":820,"length":0}},{"zoneId":"301e2dc2-7e13-11e8-8060-e284abfd2bc4","zoneName":"Australia","ranking":{"position":633,"length":0}},{"zoneId":"301e2e52-7e13-11e8-8060-e284abfd2bc4","zoneName":"Australian Capital Territory","ranking":{"position":24,"length":0}}],"mapUid":"kFAkAeGS10_LZqazKRtwTClKAWa","groupUid":"Personal_Best"}
+[   ScriptRuntime] [ TRAC] [04:44:13.443] [DiscordRivalryPing]  Nadeo request failed with HTTP 403: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[kFAkAeGS10_LZqazKRtwTClKAWa]=20002 ["club_Join:error-notAllowed"]
+[   ScriptRuntime] [ TRAC] [04:44:14.677] [DiscordRivalryPing]  Nadeo request failed with HTTP 403: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[kFAkAeGS10_LZqazKRtwTClKAWa]=20002 ["club_Join:error-notAllowed"]
+[   ScriptRuntime] [ TRAC] [04:44:16.027] [DiscordRivalryPing]  Nadeo request failed with HTTP 403: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[kFAkAeGS10_LZqazKRtwTClKAWa]=20002 ["club_Join:error-notAllowed"]
+[   ScriptRuntime] [ TRAC] [04:44:16.035] [DiscordRivalryPing]  Nadeo POST request exhausted retries: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[kFAkAeGS10_LZqazKRtwTClKAWa]=20002
+[   ScriptRuntime] [ TRAC] [04:44:16.035] [DiscordRivalryPing]  Club leaderboard request failed or returned an unexpected response for club 117364 map kFAkAeGS10_LZqazKRtwTClKAWa: {}
+[   ScriptRuntime] [ TRAC] [04:44:17.360] [DiscordRivalryPing]  Nadeo request failed with HTTP 403: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[kFAkAeGS10_LZqazKRtwTClKAWa]=19972 ["club_Join:error-notAllowed"]
+[   ScriptRuntime] [ TRAC] [04:44:18.593] [DiscordRivalryPing]  Nadeo request failed with HTTP 403: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[kFAkAeGS10_LZqazKRtwTClKAWa]=19972 ["club_Join:error-notAllowed"]
+[   ScriptRuntime] [ TRAC] [04:44:19.835] [DiscordRivalryPing]  Nadeo request failed with HTTP 403: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[kFAkAeGS10_LZqazKRtwTClKAWa]=19972 ["club_Join:error-notAllowed"]
+[   ScriptRuntime] [ TRAC] [04:44:19.844] [DiscordRivalryPing]  Nadeo POST request exhausted retries: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[kFAkAeGS10_LZqazKRtwTClKAWa]=19972
+[   ScriptRuntime] [ TRAC] [04:44:19.844] [DiscordRivalryPing]  Club leaderboard request failed or returned an unexpected response for club 117364 map kFAkAeGS10_LZqazKRtwTClKAWa: {}
+[   ScriptRuntime] [ TRAC] [04:44:19.844] [DiscordRivalryPing]  Club Discord Rivalry Position: 0 -> 0
+[   ScriptRuntime] [ TRAC] [04:44:21.652] [DiscordRivalryPing]  Sent webhook Discord Rivalry to Discord
+[   ScriptRuntime] [  LOG] [04:47:16.699] [GrindingStats]  Wrote finishes 25 resets 62 time 1237227 respawns 59
+[   ScriptRuntime] [  LOG] [04:47:16.699] [GrindingStats]  medals [{"medal":0,"achieved":true,"achieved_time":"      88664"},{"medal":1,"achieved":true,"achieved_time":"      88664"},{"medal":2,"achieved":true,"achieved_time":"     159412"},{"medal":3,"achieved":true,"achieved_time":"     159412"},{"medal":4,"achieved":false,"achieved_time":"          0"},{"medal":5,"achieved":false,"achieved_time":"          0"}]
+[   ScriptRuntime] [  LOG] [04:47:16.699] [GrindingStats]  to C:/users/steamuser/OpenplanetNext/PluginStorage/GrindingStats/data/kFAkAeGS10_LZqazKRtwTClKAWa.json
+[   ScriptRuntime] [  LOG] [04:48:39.508] [SplitSpeeds]  ToFile! time: 19808, C:/users/steamuser/OpenplanetNext/PluginStorage/SplitSpeeds/kFAkAeGS10_LZqazKRtwTClKAWa.json
+[   ScriptRuntime] [ TRAC] [04:48:39.801] [DiscordRivalryPing]  New PB: 19972 -> 19808
+[   ScriptRuntime] [ TRAC] [04:48:39.976] [WarriorMedals]  new pb: 0:19.808
+[   ScriptRuntime] [ TRAC] [04:48:39.976] [WarriorMedals]  setting totals
+[   ScriptRuntime] [ TRAC] [04:48:39.985] [WarriorMedals]  setting totals done after 10ms
+[   ScriptRuntime] [ TRAC] [04:48:41.015] [DiscordRivalryPing]  {"score":19808,"zones":[{"zoneId":"301e1b69-7e13-11e8-8060-e284abfd2bc4","zoneName":"World","ranking":{"position":14354,"length":0}},{"zoneId":"301e237a-7e13-11e8-8060-e284abfd2bc4","zoneName":"Oceania","ranking":{"position":586,"length":0}},{"zoneId":"301e2dc2-7e13-11e8-8060-e284abfd2bc4","zoneName":"Australia","ranking":{"position":461,"length":0}},{"zoneId":"301e2e52-7e13-11e8-8060-e284abfd2bc4","zoneName":"Australian Capital Territory","ranking":{"position":19,"length":0}}],"mapUid":"kFAkAeGS10_LZqazKRtwTClKAWa","groupUid":"Personal_Best"}
+[   ScriptRuntime] [ TRAC] [04:48:43.785] [DiscordRivalryPing]  Nadeo request failed with HTTP 403: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[kFAkAeGS10_LZqazKRtwTClKAWa]=19972 ["club_Join:error-notAllowed"]
+[   ScriptRuntime] [ TRAC] [04:48:45.118] [DiscordRivalryPing]  Nadeo request failed with HTTP 403: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[kFAkAeGS10_LZqazKRtwTClKAWa]=19972 ["club_Join:error-notAllowed"]
+[   ScriptRuntime] [ TRAC] [04:48:46.494] [DiscordRivalryPing]  Nadeo request failed with HTTP 403: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[kFAkAeGS10_LZqazKRtwTClKAWa]=19972 ["club_Join:error-notAllowed"]
+[   ScriptRuntime] [ TRAC] [04:48:46.502] [DiscordRivalryPing]  Nadeo POST request exhausted retries: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[kFAkAeGS10_LZqazKRtwTClKAWa]=19972
+[   ScriptRuntime] [ TRAC] [04:48:46.502] [DiscordRivalryPing]  Club leaderboard request failed or returned an unexpected response for club 117364 map kFAkAeGS10_LZqazKRtwTClKAWa: {}
+[   ScriptRuntime] [ TRAC] [04:48:47.864] [DiscordRivalryPing]  Nadeo request failed with HTTP 403: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[kFAkAeGS10_LZqazKRtwTClKAWa]=19808 ["club_Join:error-notAllowed"]
+[   ScriptRuntime] [ TRAC] [04:48:49.090] [DiscordRivalryPing]  Nadeo request failed with HTTP 403: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[kFAkAeGS10_LZqazKRtwTClKAWa]=19808 ["club_Join:error-notAllowed"]
+[   ScriptRuntime] [ TRAC] [04:48:50.396] [DiscordRivalryPing]  Nadeo request failed with HTTP 403: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[kFAkAeGS10_LZqazKRtwTClKAWa]=19808 ["club_Join:error-notAllowed"]
+[   ScriptRuntime] [ TRAC] [04:48:50.405] [DiscordRivalryPing]  Nadeo POST request exhausted retries: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[kFAkAeGS10_LZqazKRtwTClKAWa]=19808
+[   ScriptRuntime] [ TRAC] [04:48:50.405] [DiscordRivalryPing]  Club leaderboard request failed or returned an unexpected response for club 117364 map kFAkAeGS10_LZqazKRtwTClKAWa: {}
+[   ScriptRuntime] [ TRAC] [04:48:50.405] [DiscordRivalryPing]  Club Discord Rivalry Position: 0 -> 0
+[   ScriptRuntime] [ TRAC] [04:48:52.070] [DiscordRivalryPing]  Sent webhook Discord Rivalry to Discord
+[   ScriptRuntime] [  LOG] [04:52:16.865] [GrindingStats]  Wrote finishes 32 resets 80 time 1501431 respawns 67
+[   ScriptRuntime] [  LOG] [04:52:16.865] [GrindingStats]  medals [{"medal":0,"achieved":true,"achieved_time":"      88664"},{"medal":1,"achieved":true,"achieved_time":"      88664"},{"medal":2,"achieved":true,"achieved_time":"     159412"},{"medal":3,"achieved":true,"achieved_time":"     159412"},{"medal":4,"achieved":false,"achieved_time":"          0"},{"medal":5,"achieved":false,"achieved_time":"          0"}]
+[   ScriptRuntime] [  LOG] [04:52:16.865] [GrindingStats]  to C:/users/steamuser/OpenplanetNext/PluginStorage/GrindingStats/data/kFAkAeGS10_LZqazKRtwTClKAWa.json
+[   ScriptRuntime] [ TRAC] [04:52:35.539] [Copium]  new best time: 0:19.686
+[   ScriptRuntime] [  LOG] [04:57:11.550] [SplitSpeeds]  ToFile! time: 19725, C:/users/steamuser/OpenplanetNext/PluginStorage/SplitSpeeds/kFAkAeGS10_LZqazKRtwTClKAWa.json
+[   ScriptRuntime] [ TRAC] [04:57:12.100] [WarriorMedals]  new pb: 0:19.725
+[   ScriptRuntime] [ TRAC] [04:57:12.100] [WarriorMedals]  setting totals
+[   ScriptRuntime] [ TRAC] [04:57:12.110] [WarriorMedals]  setting totals done after 10ms
+[   ScriptRuntime] [ TRAC] [04:57:12.197] [DiscordRivalryPing]  New PB: 19808 -> 19725
+[   ScriptRuntime] [ TRAC] [04:57:13.407] [DiscordRivalryPing]  {"score":19725,"zones":[{"zoneId":"301e1b69-7e13-11e8-8060-e284abfd2bc4","zoneName":"World","ranking":{"position":11944,"length":0}},{"zoneId":"301e237a-7e13-11e8-8060-e284abfd2bc4","zoneName":"Oceania","ranking":{"position":486,"length":0}},{"zoneId":"301e2dc2-7e13-11e8-8060-e284abfd2bc4","zoneName":"Australia","ranking":{"position":379,"length":0}},{"zoneId":"301e2e52-7e13-11e8-8060-e284abfd2bc4","zoneName":"Australian Capital Territory","ranking":{"position":16,"length":0}}],"mapUid":"kFAkAeGS10_LZqazKRtwTClKAWa","groupUid":"Personal_Best"}
+[   ScriptRuntime] [ TRAC] [04:57:16.173] [DiscordRivalryPing]  Nadeo request failed with HTTP 403: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[kFAkAeGS10_LZqazKRtwTClKAWa]=19808 ["club_Join:error-notAllowed"]
+[   ScriptRuntime] [ TRAC] [04:57:17.507] [DiscordRivalryPing]  Nadeo request failed with HTTP 403: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[kFAkAeGS10_LZqazKRtwTClKAWa]=19808 ["club_Join:error-notAllowed"]
+[   ScriptRuntime] [  LOG] [04:57:17.882] [GrindingStats]  Wrote finishes 35 resets 89 time 1672715 respawns 79
+[   ScriptRuntime] [  LOG] [04:57:17.882] [GrindingStats]  medals [{"medal":0,"achieved":true,"achieved_time":"      88664"},{"medal":1,"achieved":true,"achieved_time":"      88664"},{"medal":2,"achieved":true,"achieved_time":"     159412"},{"medal":3,"achieved":true,"achieved_time":"     159412"},{"medal":4,"achieved":false,"achieved_time":"          0"},{"medal":5,"achieved":false,"achieved_time":"          0"}]
+[   ScriptRuntime] [  LOG] [04:57:17.882] [GrindingStats]  to C:/users/steamuser/OpenplanetNext/PluginStorage/GrindingStats/data/kFAkAeGS10_LZqazKRtwTClKAWa.json
+[   ScriptRuntime] [ TRAC] [04:57:18.774] [DiscordRivalryPing]  Nadeo request failed with HTTP 403: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[kFAkAeGS10_LZqazKRtwTClKAWa]=19808 ["club_Join:error-notAllowed"]
+[   ScriptRuntime] [ TRAC] [04:57:18.782] [DiscordRivalryPing]  Nadeo POST request exhausted retries: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[kFAkAeGS10_LZqazKRtwTClKAWa]=19808
+[   ScriptRuntime] [ TRAC] [04:57:18.782] [DiscordRivalryPing]  Club leaderboard request failed or returned an unexpected response for club 117364 map kFAkAeGS10_LZqazKRtwTClKAWa: {}
+[   ScriptRuntime] [ TRAC] [04:57:20.007] [DiscordRivalryPing]  Nadeo request failed with HTTP 403: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[kFAkAeGS10_LZqazKRtwTClKAWa]=19725 ["club_Join:error-notAllowed"]
+[   ScriptRuntime] [ TRAC] [04:57:21.348] [DiscordRivalryPing]  Nadeo request failed with HTTP 403: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[kFAkAeGS10_LZqazKRtwTClKAWa]=19725 ["club_Join:error-notAllowed"]
+[   ScriptRuntime] [ TRAC] [04:57:22.582] [DiscordRivalryPing]  Nadeo request failed with HTTP 403: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[kFAkAeGS10_LZqazKRtwTClKAWa]=19725 ["club_Join:error-notAllowed"]
+[   ScriptRuntime] [ TRAC] [04:57:22.591] [DiscordRivalryPing]  Nadeo POST request exhausted retries: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[kFAkAeGS10_LZqazKRtwTClKAWa]=19725
+[   ScriptRuntime] [ TRAC] [04:57:22.591] [DiscordRivalryPing]  Club leaderboard request failed or returned an unexpected response for club 117364 map kFAkAeGS10_LZqazKRtwTClKAWa: {}
+[   ScriptRuntime] [ TRAC] [04:57:22.591] [DiscordRivalryPing]  Club Discord Rivalry Position: 0 -> 0
+[   ScriptRuntime] [ TRAC] [04:57:24.316] [DiscordRivalryPing]  Sent webhook Discord Rivalry to Discord
+[   ScriptRuntime] [  LOG] [05:00:30.136] [SplitSpeeds]  ToFile! time: 19698, C:/users/steamuser/OpenplanetNext/PluginStorage/SplitSpeeds/kFAkAeGS10_LZqazKRtwTClKAWa.json
+[   ScriptRuntime] [ TRAC] [05:00:30.408] [DiscordRivalryPing]  New PB: 19725 -> 19698
+[   ScriptRuntime] [ TRAC] [05:00:31.327] [WarriorMedals]  new pb: 0:19.698
+[   ScriptRuntime] [ TRAC] [05:00:31.327] [WarriorMedals]  setting totals
+[   ScriptRuntime] [ TRAC] [05:00:31.337] [WarriorMedals]  setting totals done after 9ms
+[   ScriptRuntime] [ TRAC] [05:00:31.625] [DiscordRivalryPing]  {"score":19698,"zones":[{"zoneId":"301e1b69-7e13-11e8-8060-e284abfd2bc4","zoneName":"World","ranking":{"position":11245,"length":0}},{"zoneId":"301e237a-7e13-11e8-8060-e284abfd2bc4","zoneName":"Oceania","ranking":{"position":452,"length":0}},{"zoneId":"301e2dc2-7e13-11e8-8060-e284abfd2bc4","zoneName":"Australia","ranking":{"position":360,"length":0}},{"zoneId":"301e2e52-7e13-11e8-8060-e284abfd2bc4","zoneName":"Australian Capital Territory","ranking":{"position":16,"length":0}}],"mapUid":"kFAkAeGS10_LZqazKRtwTClKAWa","groupUid":"Personal_Best"}
+[   ScriptRuntime] [ TRAC] [05:00:34.391] [DiscordRivalryPing]  Nadeo request failed with HTTP 403: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[kFAkAeGS10_LZqazKRtwTClKAWa]=19725 ["club_Join:error-notAllowed"]
+[   ScriptRuntime] [ TRAC] [05:00:35.725] [DiscordRivalryPing]  Nadeo request failed with HTTP 403: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[kFAkAeGS10_LZqazKRtwTClKAWa]=19725 ["club_Join:error-notAllowed"]
+[   ScriptRuntime] [ TRAC] [05:00:36.950] [DiscordRivalryPing]  Nadeo request failed with HTTP 403: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[kFAkAeGS10_LZqazKRtwTClKAWa]=19725 ["club_Join:error-notAllowed"]
+[   ScriptRuntime] [ TRAC] [05:00:36.958] [DiscordRivalryPing]  Nadeo POST request exhausted retries: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[kFAkAeGS10_LZqazKRtwTClKAWa]=19725
+[   ScriptRuntime] [ TRAC] [05:00:36.958] [DiscordRivalryPing]  Club leaderboard request failed or returned an unexpected response for club 117364 map kFAkAeGS10_LZqazKRtwTClKAWa: {}
+[   ScriptRuntime] [ TRAC] [05:00:38.268] [DiscordRivalryPing]  Nadeo request failed with HTTP 403: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[kFAkAeGS10_LZqazKRtwTClKAWa]=19698 ["club_Join:error-notAllowed"]
+[   ScriptRuntime] [ TRAC] [05:00:39.610] [DiscordRivalryPing]  Nadeo request failed with HTTP 403: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[kFAkAeGS10_LZqazKRtwTClKAWa]=19698 ["club_Join:error-notAllowed"]
+[   ScriptRuntime] [ TRAC] [05:00:40.951] [DiscordRivalryPing]  Nadeo request failed with HTTP 403: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[kFAkAeGS10_LZqazKRtwTClKAWa]=19698 ["club_Join:error-notAllowed"]
+[   ScriptRuntime] [ TRAC] [05:00:40.960] [DiscordRivalryPing]  Nadeo POST request exhausted retries: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[kFAkAeGS10_LZqazKRtwTClKAWa]=19698
+[   ScriptRuntime] [ TRAC] [05:00:40.960] [DiscordRivalryPing]  Club leaderboard request failed or returned an unexpected response for club 117364 map kFAkAeGS10_LZqazKRtwTClKAWa: {}
+[   ScriptRuntime] [ TRAC] [05:00:40.960] [DiscordRivalryPing]  Club Discord Rivalry Position: 0 -> 0
+[   ScriptRuntime] [ TRAC] [05:00:42.593] [DiscordRivalryPing]  Sent webhook Discord Rivalry to Discord
+[   ScriptRuntime] [  LOG] [05:01:27.139] [SplitSpeeds]  ToFile! time: 19695, C:/users/steamuser/OpenplanetNext/PluginStorage/SplitSpeeds/kFAkAeGS10_LZqazKRtwTClKAWa.json
+[   ScriptRuntime] [ TRAC] [05:01:27.736] [DiscordRivalryPing]  New PB: 19698 -> 19695
+[   ScriptRuntime] [ TRAC] [05:01:27.827] [WarriorMedals]  new pb: 0:19.695
+[   ScriptRuntime] [ TRAC] [05:01:27.827] [WarriorMedals]  setting totals
+[   ScriptRuntime] [ TRAC] [05:01:27.836] [WarriorMedals]  setting totals done after 9ms
+[   ScriptRuntime] [ TRAC] [05:01:29.041] [DiscordRivalryPing]  {"score":19695,"zones":[{"zoneId":"301e1b69-7e13-11e8-8060-e284abfd2bc4","zoneName":"World","ranking":{"position":11162,"length":0}},{"zoneId":"301e237a-7e13-11e8-8060-e284abfd2bc4","zoneName":"Oceania","ranking":{"position":447,"length":0}},{"zoneId":"301e2dc2-7e13-11e8-8060-e284abfd2bc4","zoneName":"Australia","ranking":{"position":356,"length":0}},{"zoneId":"301e2e52-7e13-11e8-8060-e284abfd2bc4","zoneName":"Australian Capital Territory","ranking":{"position":16,"length":0}}],"mapUid":"kFAkAeGS10_LZqazKRtwTClKAWa","groupUid":"Personal_Best"}
+[   ScriptRuntime] [ TRAC] [05:01:31.799] [DiscordRivalryPing]  Nadeo request failed with HTTP 403: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[kFAkAeGS10_LZqazKRtwTClKAWa]=19698 ["club_Join:error-notAllowed"]
+[   ScriptRuntime] [ TRAC] [05:01:33.033] [DiscordRivalryPing]  Nadeo request failed with HTTP 403: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[kFAkAeGS10_LZqazKRtwTClKAWa]=19698 ["club_Join:error-notAllowed"]
+[   ScriptRuntime] [ TRAC] [05:01:34.400] [DiscordRivalryPing]  Nadeo request failed with HTTP 403: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[kFAkAeGS10_LZqazKRtwTClKAWa]=19698 ["club_Join:error-notAllowed"]
+[   ScriptRuntime] [ TRAC] [05:01:34.408] [DiscordRivalryPing]  Nadeo POST request exhausted retries: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[kFAkAeGS10_LZqazKRtwTClKAWa]=19698
+[   ScriptRuntime] [ TRAC] [05:01:34.408] [DiscordRivalryPing]  Club leaderboard request failed or returned an unexpected response for club 117364 map kFAkAeGS10_LZqazKRtwTClKAWa: {}
+[   ScriptRuntime] [ TRAC] [05:01:35.725] [DiscordRivalryPing]  Nadeo request failed with HTTP 403: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[kFAkAeGS10_LZqazKRtwTClKAWa]=19695 ["club_Join:error-notAllowed"]
+[   ScriptRuntime] [ TRAC] [05:01:37.050] [DiscordRivalryPing]  Nadeo request failed with HTTP 403: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[kFAkAeGS10_LZqazKRtwTClKAWa]=19695 ["club_Join:error-notAllowed"]
+[   ScriptRuntime] [ TRAC] [05:01:38.275] [DiscordRivalryPing]  Nadeo request failed with HTTP 403: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[kFAkAeGS10_LZqazKRtwTClKAWa]=19695 ["club_Join:error-notAllowed"]
+[   ScriptRuntime] [ TRAC] [05:01:38.283] [DiscordRivalryPing]  Nadeo POST request exhausted retries: https://live-services.trackmania.nadeo.live/api/token/leaderboard/group/map/club/117364?scores[kFAkAeGS10_LZqazKRtwTClKAWa]=19695
+[   ScriptRuntime] [ TRAC] [05:01:38.283] [DiscordRivalryPing]  Club leaderboard request failed or returned an unexpected response for club 117364 map kFAkAeGS10_LZqazKRtwTClKAWa: {}
+[   ScriptRuntime] [ TRAC] [05:01:38.283] [DiscordRivalryPing]  Club Discord Rivalry Position: 0 -> 0
+[   ScriptRuntime] [ TRAC] [05:01:40.092] [DiscordRivalryPing]  Sent webhook Discord Rivalry to Discord
+[   ScriptRuntime] [  LOG] [05:02:17.964] [GrindingStats]  Wrote finishes 38 resets 112 time 1931392 respawns 88
+[   ScriptRuntime] [  LOG] [05:02:17.964] [GrindingStats]  medals [{"medal":0,"achieved":true,"achieved_time":"      88664"},{"medal":1,"achieved":true,"achieved_time":"      88664"},{"medal":2,"achieved":true,"achieved_time":"     159412"},{"medal":3,"achieved":true,"achieved_time":"     159412"},{"medal":4,"achieved":false,"achieved_time":"          0"},{"medal":5,"achieved":false,"achieved_time":"          0"}]
+[   ScriptRuntime] [  LOG] [05:02:17.964] [GrindingStats]  to C:/users/steamuser/OpenplanetNext/PluginStorage/GrindingStats/data/kFAkAeGS10_LZqazKRtwTClKAWa.json
+[   ScriptRuntime] [ TRAC] [05:06:28.451] [NadeoServices]  Requesting token for audience "NadeoLiveServices"
+[   ScriptRuntime] [ TRAC] [05:06:28.810] [NadeoServices]  Got token for audience "NadeoLiveServices"
+[   ScriptRuntime] [  LOG] [05:07:18.135] [GrindingStats]  Wrote finishes 40 resets 143 time 2177989 respawns 97
+[   ScriptRuntime] [  LOG] [05:07:18.135] [GrindingStats]  medals [{"medal":0,"achieved":true,"achieved_time":"      88664"},{"medal":1,"achieved":true,"achieved_time":"      88664"},{"medal":2,"achieved":true,"achieved_time":"     159412"},{"medal":3,"achieved":true,"achieved_time":"     159412"},{"medal":4,"achieved":false,"achieved_time":"          0"},{"medal":5,"achieved":false,"achieved_time":"          0"}]
+[   ScriptRuntime] [  LOG] [05:07:18.135] [GrindingStats]  to C:/users/steamuser/OpenplanetNext/PluginStorage/GrindingStats/data/kFAkAeGS10_LZqazKRtwTClKAWa.json
+[        Platform] [  LOG] [05:08:56.840]  Game is cleanly shutting down
+[        Platform] [  LOG] [05:08:56.840]  Saving settings
+[           Audio] [  LOG] [05:08:56.841]  Shutting down audio engine
+[    ScriptEngine] [  LOG] [05:08:56.850]  Stopping script engine
+[    ScriptEngine] [ TRAC] [05:08:56.851]  Unloading plugin 'Plugin_MapAudioFix'
+[    ScriptEngine] [ TRAC] [05:08:56.860]  Unloading plugin 'BigDecor'
+[    ScriptEngine] [ TRAC] [05:08:56.873]  Unloading plugin 'Copium'
+[    ScriptEngine] [ TRAC] [05:08:56.887]  Unloading plugin 'DiscordRivalryPing'
+[    ScriptEngine] [ TRAC] [05:08:56.920]  Unloading plugin 'Discord'
+[    ScriptEngine] [ TRAC] [05:08:56.941]  Unloading plugin 'GrindingStats'
+[   ScriptRuntime] [  LOG] [05:08:56.948] [GrindingStats]  Wrote finishes 40 resets 150 time 2263102 respawns 97
+[   ScriptRuntime] [  LOG] [05:08:56.948] [GrindingStats]  medals [{"medal":0,"achieved":true,"achieved_time":"      88664"},{"medal":1,"achieved":true,"achieved_time":"      88664"},{"medal":2,"achieved":true,"achieved_time":"     159412"},{"medal":3,"achieved":true,"achieved_time":"     159412"},{"medal":4,"achieved":false,"achieved_time":"          0"},{"medal":5,"achieved":false,"achieved_time":"          0"}]
+[   ScriptRuntime] [  LOG] [05:08:56.948] [GrindingStats]  to C:/users/steamuser/OpenplanetNext/PluginStorage/GrindingStats/data/kFAkAeGS10_LZqazKRtwTClKAWa.json
+[    ScriptEngine] [ TRAC] [05:08:56.977]  Unloading plugin 'Play'
+[    ScriptEngine] [ TRAC] [05:08:56.990]  Unloading plugin 'Gear-Change-Indicator'
+[    ScriptEngine] [ TRAC] [05:08:56.997]  Unloading plugin 'PluginManager'
+[    ScriptEngine] [ TRAC] [05:08:57.026]  Unloading plugin 'Controls'
+[    ScriptEngine] [ TRAC] [05:08:57.033]  Unloading plugin 'WarriorMedals'
+[   ScriptRuntime] [ TRAC] [05:08:57.033] [WarriorMedals]  saving PBs to file
+[   ScriptRuntime] [ TRAC] [05:08:57.033] [WarriorMedals]  saved all PBs (282) after 0ms
+[    ScriptEngine] [ TRAC] [05:08:57.066]  Unloading plugin 'UnintrusiveCheckpointTimer'
+[    ScriptEngine] [ TRAC] [05:08:57.067]  Unloading plugin 'ghosts-pp'
+[    ScriptEngine] [ TRAC] [05:08:57.137]  Unloading plugin 'ChampionMedals'
+[    ScriptEngine] [ TRAC] [05:08:57.165]  Unloading plugin 'ClassicMenu'
+[    ScriptEngine] [ TRAC] [05:08:57.166]  Unloading plugin 'Stats'
+[    ScriptEngine] [ TRAC] [05:08:57.168]  Unloading plugin 'UsefulInformation'
+[    ScriptEngine] [ TRAC] [05:08:57.168]  Unloading plugin 'anyghost'
+[    ScriptEngine] [ TRAC] [05:08:57.170]  Unloading plugin 'ak-hints'
+[    ScriptEngine] [ TRAC] [05:08:57.173]  Unloading plugin 'InfiniteEmbedSize'
+[   ScriptRuntime] [  LOG] [05:08:57.173] [InfiniteEmbedSize]  Patch reverted!
+[    ScriptEngine] [ TRAC] [05:08:57.174]  Unloading plugin 'SplitSpeeds'
+[    ScriptEngine] [ TRAC] [05:08:57.175]  Unloading plugin 'Finetuner'
+[    ScriptEngine] [ TRAC] [05:08:57.176]  Unloading plugin 'Dashboard'
+[    ScriptEngine] [ TRAC] [05:08:57.193]  Unloading plugin 'VehicleState'
+[    ScriptEngine] [ TRAC] [05:08:57.194]  Unloading plugin 'EditorDeveloper'
+[    ScriptEngine] [ TRAC] [05:08:57.197]  Unloading plugin 'Camera'
+[    ScriptEngine] [ TRAC] [05:08:57.197]  Unloading plugin 'UltimateMedalsExtended'
+[    ScriptEngine] [ TRAC] [05:08:57.208]  Unloading plugin 'MLFeedRaceData'
+[   ScriptRuntime] [ TRAC] [05:08:57.208] [MLFeedRaceData]  _Unload, unloading hooks and removing injected ML
+[   ScriptRuntime] [ TRAC] [05:08:57.208] [MLFeedRaceData]  UnregisteredMLHook objects (6) for types: MLHook_Event_ListUids_SliceInfo, MLHook_Event_ListUids_Pair, MLHook_Event_ListUids_Clear, MLHook_Event_ListUids_OrigMapIx, MLHook_Event_ListUids_IsReqActive, MLHook_Event_ListUids_UidsResp
+[   ScriptRuntime] [ TRAC] [05:08:57.208] [MLFeedRaceData]  UnregisteredMLHook objects (9) for types: MLHook_Event_RaceStats_PlayerCP, MLHook_Event_RaceStats_PlayerLeft, MLHook_Event_RaceStats_PlayerRaceTimes, MLHook_Event_RaceStats_PlayerInfo, MLHook_Event_RaceStats_MatchKeyPair, MLHook_Event_RaceStats_COTDQualiInfo, MLHook_Event_RaceStats_LapsNb, MLHook_Event_RaceStats_Warmup, MLHook_Event_RaceStats_PlayerRaceProgression
+[   ScriptRuntime] [ TRAC] [05:08:57.208] [MLFeedRaceData]  UnregisteredMLHook objects (2) for types: MLHook_Event_MLFeedKOs_PlayerStatus, MLHook_Event_MLFeedKOs_MatchKeyPair
+[   ScriptRuntime] [ TRAC] [05:08:57.208] [MLFeedRaceData]  UnregisteredMLHook objects (1) for types: MLHook_Event_TeamsFeed_MatchKeyPair
+[   ScriptRuntime] [ TRAC] [05:08:57.208] [MLFeedRaceData]  UnregisteredMLHook objects (1) for types: TMGame_Record_NewRecord
+[   ScriptRuntime] [ TRAC] [05:08:57.208] [MLFeedRaceData]  UnregisteredMLHook objects (2) for types: MLHook_Event_GhostData, MLHook_Event_GhostData_Removed
+[    ScriptEngine] [ TRAC] [05:08:57.263]  Unloading plugin 'MLHook'
+[    ScriptEngine] [ TRAC] [05:08:57.280]  Unloading plugin 'NadeoServices'
+[    ScriptEngine] [  LOG] [05:08:57.283]  Releasing script context
+[        Platform] [  LOG] [05:09:00.649]  Saving settings
+[           Audio] [  LOG] [05:09:00.649]  Shutting down audio engine
+[    ScriptEngine] [  LOG] [05:09:00.649]  Stopping script engine
+[    ScriptEngine] [  LOG] [05:09:00.649]  Releasing script context
+[        Platform] [  LOG] [05:09:00.649]  Terminating Openplanet..
+[           Audio] [  LOG] [05:09:00.649]  Shutting down audio engine

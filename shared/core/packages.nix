@@ -201,7 +201,6 @@
       taplo
       anki
       pandoc
-      zotero
       zbar
       bitwarden-cli
       geogebra6
@@ -216,6 +215,7 @@
       ltspice
       sioyek
       vivaldi
+      zotero
     ]
     ++ (with pkgs-unstable; [
       tetrio-desktop
