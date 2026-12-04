@@ -215,15 +215,15 @@
       ltspice
       sioyek
       vivaldi
-      zotero
+      # zotero
     ]
     ++ (with pkgs-unstable; [
       tetrio-desktop
       hyprshutdown
       logseq
-      (discord.override {
-        withOpenASAR = true; # can do this here too
-        withVencord = true;
-      })
+      # (discord.override {
+      #   withOpenASAR = true; # can do this here too
+      #   withVencord = true;
+      # })
     ]);
 }
