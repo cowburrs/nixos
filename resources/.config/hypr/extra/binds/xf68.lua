@@ -6,8 +6,20 @@ hl.bind("code:201", hl.dsp.exec_cmd("~/.config/hypr/extra/scripts/inputmute.sh")
 
 hl.bind("XF86MonBrightnessUp", hl.dsp.exec_cmd("brightnessctl -e4 -n2 set 5%+"), { locked = true, repeating = true })
 hl.bind("XF86MonBrightnessDown", hl.dsp.exec_cmd("brightnessctl -e4 -n2 set 5%-"), { locked = true, repeating = true })
-hl.bind("XF86MonBrightnessUp", hl.dsp.exec_cmd("ddcutil setvcp 10 + 10"), { locked = true, repeating = true })
-hl.bind("XF86MonBrightnessDown", hl.dsp.exec_cmd("ddcutil setvcp 10 - 10"), { locked = true, repeating = true })
+
+local function brightness(dir)
+	return hl.dsp.exec_cmd(
+		"ddcutil --sn HNAY700145 --noverify setvcp 10 "
+			.. dir
+			.. " 10 & "
+			.. "ddcutil --sn HNAL500105 --noverify setvcp 10 "
+			.. dir
+			.. " 10"
+	)
+end
+
+hl.bind("XF86MonBrightnessUp", brightness("+"), { locked = true, repeating = true })
+hl.bind("XF86MonBrightnessDown", brightness("-"), { locked = true, repeating = true })
 
 hl.bind("XF86AudioNext", hl.dsp.exec_cmd("playerctl --player=spotify next"), { locked = true })
 hl.bind("XF86AudioPause", hl.dsp.exec_cmd("playerctl --player=spotify play-pause"), { locked = true })
