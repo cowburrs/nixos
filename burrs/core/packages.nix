@@ -44,6 +44,7 @@
       obs-gstreamer
       obs-vkcapture
       obs-livesplit-one
+      input-overlay
     ];
   };
 

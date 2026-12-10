@@ -5,6 +5,9 @@ local config = {
 	theme = {
 		background = "#303030ff",
 	},
+	input = {
+		confine_pointer = true,
+	},
 }
 
 local Scene = require("waywork.scene")
