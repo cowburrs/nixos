@@ -57,6 +57,7 @@
       ];
       files = {
         eye_overlay = ../../resources/misc/waywall/overlay.png;
+        oneshot_overlay = ../../resources/misc/waywall/oneshot-crosshair.png;
       };
 
       source = ../../resources/misc/waywall/init.lua;

@@ -7,6 +7,7 @@ local config = {
 	},
 	input = {
 		confine_pointer = true,
+		remaps = { ["LeftAlt"] = "F3" },
 	},
 }
 
